@@ -38,7 +38,7 @@ The scheduled workflow refreshes only exact, approved public registrations. Rele
 
 ## Vercel deployment
 
-Import this repository in Vercel using Next.js and Node.js 24. Use the repository root. The install command is `npm ci`, build command is `npm run validate && npm run build`, and static output is `out`.
+Import this repository at the Vercel project root. The repository pins Node.js 24 and uses the static hosting preset. The build command and output directory are in `vercel.json`.
 
 Set `SITE_URL` to the verified HTTPS canonical origin in **Production** and redeploy after binding the domain. The sitemap and indexing directives enable indexing when the origin is configured. Leave `SITE_URL` unset in preview deployments. For a private staging preview, enable Vercel Deployment Protection. The application does not need API keys or access to MathLab research infrastructure.
 
