@@ -1,6 +1,11 @@
 name: Prepare public evidence updates
 on:
   workflow_dispatch:
+    inputs:
+      public_events:
+        description: JSON array of public evidence events
+        required: false
+        type: string
   schedule:
     - cron: '37 11 * * *'
 permissions:
@@ -18,12 +23,17 @@ jobs:
       - name: Refresh pinned registrations and find unlisted public releases
         env:
           GH_TOKEN: ${{ github.token }}
+          PUBLIC_EVENTS: ${{ inputs.public_events }}
         run: |
           npm run sync:public
           npm run validate
           mkdir evidence-review
           git diff -- content/registry.snapshot.json content/manifest.json > evidence-review/registry.patch
           node scripts/prepare-updates.mjs > evidence-review/release-candidates.json
+          if [ -n "$PUBLIC_EVENTS" ]; then
+            (umask 077 && printf '%s' "$PUBLIC_EVENTS" > "$RUNNER_TEMP/mathlab-public-events.json")
+            node scripts/prepare-updates.mjs "$RUNNER_TEMP/mathlab-public-events.json" > evidence-review/event-candidates.json
+          fi
       - uses: actions/upload-artifact@v7
         with:
           name: mathlab-public-evidence-review
