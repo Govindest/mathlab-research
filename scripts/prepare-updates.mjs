@@ -1,5 +1,6 @@
 import { readFile } from 'node:fs/promises';
 import { z } from 'zod';
+import { doiMetadataUrl } from './doi-metadata.mjs';
 
 const { projects } = JSON.parse(await readFile(new URL('../content/manifest.json', import.meta.url)));
 const catalog = new Map(projects.map(project => [project.slug, project]));
@@ -19,7 +20,12 @@ const event = z.strictObject({
 });
 async function get(url, headers = {}) {
   const r = await fetch(url,{headers,redirect:'follow',signal:AbortSignal.timeout(20000)});
-  if (!r.ok) throw new Error('Evidence request failed with HTTP '+r.status);
+  if (!r.ok) {
+    await r.body?.cancel();
+    const lookup = doiMetadataUrl(url);
+    if (lookup && r.status === 403) return get(lookup);
+    throw new Error('Evidence request failed with HTTP '+r.status);
+  }
   return r;
 }
 async function discoverReleases() {

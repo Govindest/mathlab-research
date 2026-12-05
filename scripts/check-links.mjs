@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises';
+import { doiMetadataUrl } from './doi-metadata.mjs';
 
 const { projects, formal, open } = JSON.parse(await readFile(new URL('../content/manifest.json', import.meta.url)));
 const links = [...new Set([
@@ -27,10 +28,9 @@ const workers = Array.from({ length: 8 }, async () => {
     try {
       const head = await request(url, 'HEAD');
       const status = head >= 400 ? await request(url, 'GET') : head;
-      if (status >= 400 && url.startsWith('https://doi.org/')) {
-        const doi = url.slice('https://doi.org/'.length);
-        const lookup = doi.startsWith('10.5281/') ? 'https://api.datacite.org/dois/' : 'https://api.crossref.org/works/';
-        const metadata = await request(lookup+doi,'GET');
+      const lookup = doiMetadataUrl(url);
+      if (status >= 400 && lookup) {
+        const metadata = await request(lookup,'GET');
         if (metadata === 200) {
           console.log('Confirmed DOI metadata:',url);
           results.push({url,status:metadata});
