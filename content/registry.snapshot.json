@@ -1,0 +1,400 @@
+[
+  {
+    "slug": "bala-supercongruence",
+    "id": "PALOMAR-2026-11-29-000122",
+    "version": 1,
+    "commit": "d123423ddc52ead576ae182643b86f6495fe1a4a",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000122&version=1",
+    "registeredAt": "2026-11-29T20:34:28Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "BalaGeneral.bala_conjecture",
+      "BalaGeneral.scaled_choose_expansion",
+      "BalaGeneral.special_a357508"
+    ],
+    "challenge": "https://github.com/Govindest/bala-supercongruence/blob/d123423ddc52ead576ae182643b86f6495fe1a4a/Challenge.lean",
+    "solution": "https://github.com/Govindest/bala-supercongruence/blob/d123423ddc52ead576ae182643b86f6495fe1a4a/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46281273809",
+    "code": "theorem scaled_choose_expansion (p : ℕ) (hp : Nat.Prime p) (hp5 : 5 ≤ p)\n    (r : ℕ) (hr : 2 ≤ r) :\n    ∃ C : ZMod (p^(3*r+3)),\n      (p : ZMod (p^(3*r+3)))^3 * C = 0 ∧\n      ∀ (A : ℤ) (B : ℕ),\n        (scaledChoose A B (p^r) : ZMod (p^(3*r+3))) =\n          (scaledChoose A B (p^(r-1)) : ZMod (p^(3*r+3))) *\n            (1 + C * (cubic A B : ZMod (p^(3*r+3))))\n\ntheorem bala_conjecture (m : ℤ) (k : ℕ) (_hk : 0 < k)\n    (p : ℕ) (hp : Nat.Prime p) (hp5 : 5 ≤ p) (r : ℕ) (hr : 2 ≤ r) :\n    bala m k (p^r) ≡ bala m k (p^(r-1)) [ZMOD (p : ℤ)^(3*r+3)]\n\ntheorem special_a357508 (n : ℕ) :\n    bala 2 1 n = ((4*n).choose (2*n) : ℤ) - 2*((4*n).choose n : ℤ)",
+    "scope": "Lean verifies Peter Bala's full OEIS A357508 prime-power conjecture over signed upper indices, including p = 5 and r = 2. A uniform cubic correction for adjacent prime-power scales gives the congruence modulo p^(3r+3) by cancellation between the two binomial terms. The proof uses finite rings, unit blocks and an exact signed binomial identity. The congruence also follows from published p-adic expansions and a prior quotient-cancellation lemma."
+  },
+  {
+    "slug": "coclass-two",
+    "id": "PALOMAR-2026-12-03-000069",
+    "version": 1,
+    "commit": "de6712e9c320e361fa70a4923b8858d3e214bcb9",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000069&version=1",
+    "registeredAt": "2026-12-03T14:18:55Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "CoclassTwo.AllPrime.second_center_counterexample"
+    ],
+    "challenge": "https://github.com/Govindest/coclass-two-counterexample/blob/de6712e9c320e361fa70a4923b8858d3e214bcb9/all-prime/Challenge.lean",
+    "solution": "https://github.com/Govindest/coclass-two-counterexample/blob/de6712e9c320e361fa70a4923b8858d3e214bcb9/all-prime/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47028516669",
+    "code": "theorem second_center_counterexample (p : ℕ) [Fact p.Prime] (hp : p ≠ 2) :\n    ∃ (G : Type) (group : Group G), letI := group\n      ∃ finite : Finite G, letI := finite\n      IsPGroup p G ∧\n      Nat.card G = p ^ (p + 3) ∧\n      Group.rank G = 2 ∧\n      Group.nilpotencyClass G + 2 = p + 3 ∧\n      (¬ ∀ x y : G, ∃ c ∈ ⁅Subgroup.closure ({x, y} : Set G),\n        Subgroup.closure ({x, y} : Set G)⁆, x ^ p * y ^ p = (x * y) ^ p * c ^ p) ∧\n      (¬ commutator G ≤\n        Subgroup.closure (Set.range fun g : G => g ^ p)) ∧\n      Subgroup.centralizer\n        (((Subgroup.center (frattini G)).map (frattini G).subtype :\n          Subgroup G) : Set G) = frattini G ∧\n      Nonempty (((Subgroup.upperCentralSeries G 2).map\n          (QuotientGroup.mk' (Subgroup.center G))) ≃*\n        (Multiplicative (ZMod p) × Multiplicative (ZMod p))) ∧\n      (¬ Subgroup.closure {g : G |\n        g ∈ Subgroup.upperCentralSeries G 2 ∧ g ^ p = 1} ≤\n        (⊤ : Subgroup G).lowerCentralSeries 2)",
+    "scope": "For every odd prime p there is a finite two-generator p-group of order p^(p+3) and class p+1 satisfying the nonregularity, nonpowerfulness, Frattini-centralizer and second-center quotient hypotheses in MathOverflow question 165301 whose second center has an element of order p outside the third lower central subgroup."
+  },
+  {
+    "slug": "six-pole-nonuniqueness",
+    "id": "PALOMAR-2026-12-03-000101",
+    "version": 1,
+    "commit": "40e178f282bf54524b9371a0d184002f9d0fc863",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000101&version=1",
+    "registeredAt": "2026-12-03T18:34:26Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "MO178616Proof.six_pole_disproof"
+    ],
+    "challenge": "https://github.com/Govindest/partial-fraction-six-pole/blob/40e178f282bf54524b9371a0d184002f9d0fc863/lean/Challenge.lean",
+    "solution": "https://github.com/Govindest/partial-fraction-six-pole/blob/40e178f282bf54524b9371a0d184002f9d0fc863/lean/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47131584701",
+    "code": "theorem MO178616Proof.six_pole_disproof :\n    ¬ (∀ p m : ℕ, 0 < p → 2 * m ≤ p →\n      let realPartBlock (i : ℕ) := if i < 2 * m then i / 2 else i - m\n      let admissible (s : Fin p → ℂ) :=\n        (∀ i, (s i).re < 0) ∧\n        (∀ i j, (s i).re = (s j).re ↔ realPartBlock i.val = realPartBlock j.val) ∧\n        (∀ i, 2 * m ≤ i.val → (s i).im = 0) ∧\n        (∀ i j, i.val < 2 * m → i.val % 2 = 0 → j.val = i.val + 1 →\n          0 < (s i).im ∧ s j = star (s i))\n      let inverseCoefficient (s : Fin p → ℂ) (i : Fin p) :=\n        s i * ∏ j ∈ Finset.univ.erase i, (s j ^ 2 - s i ^ 2)\n      ∀ s t : Fin p → ℂ, admissible s → admissible t →\n        (∀ i, (s i).re = (t i).re) → s ≠ t →\n          ¬ ∃ σ : ℝ, σ ≠ 0 ∧ ∀ i, inverseCoefficient s i = (σ : ℂ) * inverseCoefficient t i)",
+    "scope": "Two admissible and distinct sextuples of conjugate-paired pole parameters in the open left half-plane share all corresponding real parts. The reciprocal normalized partial-fraction coefficients of the first sextuple are a common strictly positive real multiple of those of the second. Lean checks the rational contraction certificate and the exact statement linkage."
+  },
+  {
+    "slug": "rainbow-thresholds",
+    "id": "PALOMAR-2026-12-04-000021",
+    "version": 1,
+    "commit": "abc49c714178ec50a57cee86f3038e17be1e7398",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000021&version=1",
+    "registeredAt": "2026-12-04T07:16:22Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "SharpRainbowMatching.exact_three_family_three_part"
+    ],
+    "challenge": "https://github.com/Govindest/sharp-rainbow-matching/blob/abc49c714178ec50a57cee86f3038e17be1e7398/palomar/Challenge.lean",
+    "solution": "https://github.com/Govindest/sharp-rainbow-matching/blob/abc49c714178ec50a57cee86f3038e17be1e7398/palomar/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47266658179",
+    "code": "theorem exact_three_family_three_part :\n    ∀ n : ℕ, 3 ≤ n →\n      IsLeast\n        {c : ℕ | ∀ F : Fin 3 → Finset (Fin 3 → Fin n),\n          (∀ i, c + i.val * n^2 < (F i).card) →\n          ∃ e : Fin 3 → Fin 3 → Fin n, (∀ i, e i ∈ F i) ∧\n            ∀ j, Function.Injective (fun i => e i j)}\n        (if n = 3 then 6 else if n = 4 then 8 else if n = 5 then 12 else 3*n-2)",
+    "scope": "For every integer n at least 3, the least nonnegative strict offset c guaranteeing a rainbow matching in three families in [n]^3 of sizes greater than c, c+n^2, and c+2n^2 is 6, 8, and 12 at n=3, 4, and 5, respectively, and 3n-2 for n at least 6."
+  },
+  {
+    "slug": "gowers-long",
+    "id": "PALOMAR-2026-12-05-000075",
+    "version": 1,
+    "commit": "400682f22fd1943c54ce0c2c8c3f280ba4cde67d",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000075&version=1",
+    "registeredAt": "2026-12-05T18:13:11Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "GowersWidthThreePalomar.width_three_exact"
+    ],
+    "challenge": "https://github.com/Govindest/gowers-long-fixed-width/blob/400682f22fd1943c54ce0c2c8c3f280ba4cde67d/Challenge.lean",
+    "solution": "https://github.com/Govindest/gowers-long-fixed-width/blob/400682f22fd1943c54ce0c2c8c3f280ba4cde67d/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47546764444",
+    "code": "theorem width_three_exact (n : ℕ) :\n    rectangularMaximalLength 3 n n = 8 * n / 5",
+    "scope": "This formalization proves that the maximum length of a two-increasing sequence in a box of side lengths 3, n, and n is floor(8n/5)."
+  },
+  {
+    "slug": "greedy-bh",
+    "id": "PALOMAR-2026-12-05-000076",
+    "version": 1,
+    "commit": "7b5dcf8612e214688a7d702aad852386c4b7b40e",
+    "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000076&version=1",
+    "registeredAt": "2026-12-05T18:23:02Z",
+    "lean": "leanprover/lean4:v4.36.0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "kernels": [
+      "Lean",
+      "nanoda",
+      "con-ron"
+    ],
+    "dependencies": [
+      {
+        "name": "mathlib",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+      },
+      {
+        "name": "plausible",
+        "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+      },
+      {
+        "name": "LeanSearchClient",
+        "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+      },
+      {
+        "name": "importGraph",
+        "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+      },
+      {
+        "name": "proofwidgets",
+        "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+      },
+      {
+        "name": "aesop",
+        "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+      },
+      {
+        "name": "Qq",
+        "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+      },
+      {
+        "name": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+      },
+      {
+        "name": "Cli",
+        "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+      }
+    ],
+    "names": [
+      "GreedyBhPalomar.fixed_order_bound"
+    ],
+    "challenge": "https://github.com/Govindest/greedy-bh-coefficient/blob/7b5dcf8612e214688a7d702aad852386c4b7b40e/Challenge.lean",
+    "solution": "https://github.com/Govindest/greedy-bh-coefficient/blob/7b5dcf8612e214688a7d702aad852386c4b7b40e/Solution.lean",
+    "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47547202490",
+    "code": "theorem fixed_order_bound (h : ℕ) (hh : 3 ≤ h) :\n    ∃ K : ℝ, 0 ≤ K ∧ ∃ N : ℕ, ∀ n ≥ N,\n      (greedy h n : ℝ) ≤ (ballotCoefficient h - boxCoefficient h) * (n : ℝ)^degree h\n        + K * (n : ℝ)^(degree h - 1)",
+    "scope": "For each fixed integer h at least 3, the nth term of the greedy B_h sequence is eventually bounded above by the difference of the ballot and box coefficients times n raised to the degree, plus an error of one lower degree with a nonnegative coefficient."
+  }
+]

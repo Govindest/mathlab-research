@@ -1,0 +1,1489 @@
+{
+  "schema": 1,
+  "projects": [
+    {
+      "slug": "rainbow-thresholds",
+      "title": "Sharp rainbow matching thresholds",
+      "track": "Mathematics",
+      "discipline": "Combinatorics",
+      "scope": "Complete",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "What size conditions force a rainbow matching in the partite setting with asymmetric family thresholds?",
+      "statement": "For three families on three equal parts of size n ≥ 3, the least strict common offset is 6, 8, and 12 at n = 3, 4, and 5, respectively, and 3n − 2 for n ≥ 6. Family i is required to have size greater than i n² plus the offset, with i starting at zero.",
+      "math": "m(n,3,3)=\\begin{cases}6&n=3\\\\8&n=4\\\\12&n=5\\\\3n-2&n\\ge6.\\end{cases}",
+      "summary": "The three families need disjoint representatives, even though they may have different sizes. The exact cutoff comes from structural bounds and finite certificates.",
+      "antecedents": "Credits shifting and saturation methods in Saengrungkongka and the asymmetric framework of Kupavskii–Popova.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Unrestricted numbers of families and parts. The registered record concerns three families on three parts.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Kupavskii and Popova, Problem 24",
+          "url": "https://arxiv.org/html/2502.03105v2#S8"
+        },
+        {
+          "label": "Saengrungkongka, Open Question 1",
+          "url": "https://arxiv.org/html/2508.07331v3#S1"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/sharp-rainbow-matching",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/sharp-rainbow-matching/releases/tag/v1.0.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/sharp-rainbow-matching/releases/download/v1.0.0/rainbow-flagship-reproducibility.zip",
+          "kind": "certificate"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/sharp-rainbow-matching/releases/download/v1.0.0/sharp-rainbow-offsets.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v1.0.0",
+          "url": "https://github.com/Govindest/sharp-rainbow-matching/releases/tag/v1.0.0",
+          "date": "2026-12-03"
+        }
+      ],
+      "repo": "sharp-rainbow-matching",
+      "featured": true,
+      "registry": [
+        "PALOMAR-2026-12-04-000021"
+      ]
+    },
+    {
+      "slug": "rainbow-half-range",
+      "title": "The sharp rainbow coefficient in the half range",
+      "track": "Mathematics",
+      "discipline": "Combinatorics",
+      "scope": "Partial",
+      "formal": "Pending",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Determine the sharp asymptotic offset in the asymmetric partite rainbow matching question.",
+      "statement": "For fixed k ≥ 3 and 2 ≤ s ≤ 2k, the least strict untruncated offset m(n,s,k) has leading coefficient Tₖ(s), where Tₖ(s) counts edges of the balanced complete k-partite graph on s vertices. For k = 2 it eventually equals T₂(s).",
+      "math": "m(n,s,k)=T_k(s)n^{k-2}+O_{s,k}(n^{k-3})\\quad(k\\ge3).",
+      "summary": "A finite rank-two theorem gives the upper bound and a bad pattern attains it.",
+      "antecedents": "The source’s bipartite obstruction and published reduction are credited. The general sharp upper coefficient for this range is the claimed contribution.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Determine the sharp coefficient for s > 2k. Complete the rank-two Lean formalization.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Kupavskii and Popova, Problem 24",
+          "url": "https://arxiv.org/html/2502.03105v2#S8"
+        },
+        {
+          "label": "Saengrungkongka, Open Question 1",
+          "url": "https://arxiv.org/html/2508.07331v3#S1"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/rainbow-matching-half-range",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/rainbow-matching-half-range/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/rainbow-matching-half-range/releases/download/v0.1.0/rainbow-half-range-v0.1.0.zip",
+          "kind": "certificate"
+        },
+        {
+          "label": "Written finite theorem and proof",
+          "url": "https://github.com/Govindest/rainbow-matching-half-range/blob/v0.1.0/MANUSCRIPT.md",
+          "kind": "source"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/rainbow-matching-half-range/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "rainbow-matching-half-range",
+      "featured": true
+    },
+    {
+      "slug": "ouyang-restricted-sumsets",
+      "title": "A sharp large-prime threshold for restricted sumsets",
+      "track": "Mathematics",
+      "discipline": "Additive combinatorics",
+      "scope": "Partial",
+      "relatedScopes": [
+        "Conditional"
+      ],
+      "formal": "Conditional",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Ouyang’s Conjecture 1.13 asks for a lower bound on a sumset after deleting one pair per smaller-side element.",
+      "statement": "There is an absolute effective cutoff P such that for prime p ≥ P, nonempty A,B ⊆ 𝔽ₚ, a=|A| ≥ b=|B| and a+2b ≤ p+5, removing at most one pair per b leaves at least a+b−3 distinct sums. Lev’s example at p+6 gives sharpness.",
+      "math": "a+2b\\le p+5\\ \\Longrightarrow\\ |A+_{\\mathcal R} B|\\ge a+b-3.",
+      "summary": "Banning one addition in each column cannot remove too many different totals when the sets are sufficiently far from wrapping around the field.",
+      "antecedents": "The note credits Lev’s sharpness example, Ouyang’s conjecture, and rectification and additive-combinatorics inputs.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "The all-prime case remains open in general. The comparison result has recorded external premises and supporting formalization.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Minghui Ouyang, Conjecture 1.13",
+          "url": "https://doi.org/10.1112/mtk.70045"
+        },
+        {
+          "label": "Vsevolod Lev, restricted sumsets",
+          "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v7i1r4/pdf"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/ouyang-restricted-sumsets",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/ouyang-restricted-sumsets/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/ouyang-restricted-sumsets/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/ouyang-restricted-sumsets/releases/download/v0.1.0/ouyang-restricted-sumsets-v0.1.0.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/ouyang-restricted-sumsets/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "ouyang-restricted-sumsets",
+      "featured": true
+    },
+    {
+      "slug": "asymmetric-css",
+      "title": "Exact asymmetric CSS code optima",
+      "track": "Science",
+      "discipline": "Quantum information",
+      "scope": "Complete",
+      "formal": "None",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "What is the largest logical dimension of a binary CSS code with ordered distances at least (3, 4)?",
+      "statement": "For every n ≥ 16, write Q=2ᵐ, m ≥ 5, with Q/2 ≤ n < Q. At n=Q/2 the maximum dimension is Q/2−2m. Above Q/2 the maximum is n−2m−1, except at n=Q−3 or Q−2, where it is n−2m−2. The upper bound includes degenerate codes.",
+      "math": "k_{\\max}(n)=\\begin{cases}n-2m&n=2^{m-1}\\\\n-2m-2&n\\in\\{2^m-3,2^m-2\\}\\\\n-2m-1&\\text{otherwise.}\\end{cases}",
+      "summary": "At two lengths near a power of two, commutation forces one extra check. Explicit constructions meet each upper bound.",
+      "antecedents": "Standard Reed–Muller shortenings supply antecedent constructions. The claim concerns the complete optimum and exceptional lengths.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Exact optima below length 16 and end-to-end Lean verification.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "CSS constructions, Calderbank and Shor",
+          "url": "https://arxiv.org/abs/quant-ph/9512032"
+        },
+        {
+          "label": "CSS constructions, Steane",
+          "url": "https://doi.org/10.1098/rspa.1996.0136"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima/releases/tag/v1.0.0",
+          "kind": "release"
+        },
+        {
+          "label": "Full proof and citation audit",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima/blob/v1.0.0/MANUSCRIPT.md",
+          "kind": "source"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v1.0.0",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima/releases/tag/v1.0.0",
+          "date": "2026-12-05"
+        }
+      ],
+      "repo": "asymmetric-css-dense-optima",
+      "featured": true
+    },
+    {
+      "slug": "nonoverlapping-codes",
+      "title": "Exact non-overlapping codes, lengths 30–34",
+      "track": "Science",
+      "discipline": "Information theory",
+      "scope": "Complete",
+      "formal": "None",
+      "publication": "Published",
+      "verification": "Exact computation",
+      "question": "Determine the maximum size and number of maximizers of binary non-overlapping codes.",
+      "statement": "With proper overlaps forbidden even between a word and itself, the maxima at lengths 30, 31, 32, 33, and 34 are 7,555,935, 14,564,533, 28,074,040, 54,114,452, and 104,308,960. The corresponding labelled counts are powers of two with exponents 3,919,946, 7,555,937, 14,564,535, 28,074,042, and 54,114,454.",
+      "math": "M(30{:}34)=(7555935,14564533,28074040,54114452,104308960).",
+      "summary": "A non-overlapping code prevents the start of one word from being mistaken for the end of another. Exhaustive exact searches certify the largest sizes and counts.",
+      "antecedents": "Earlier marker constructions give lower bounds. The release records unrestricted upper certificates and enumeration, with a priority audit.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent exact traversals and coverage checks are documented. The replay is computational evidence for the listed lengths.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Analytic optima and enumeration at further lengths.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Stanovnik, Moškon and Mraz, In search of maximum non-overlapping codes",
+          "url": "https://arxiv.org/abs/2307.12593"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/nonoverlap-30",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/download/v1.3.0/nonoverlap-34-certificate.zip",
+          "kind": "certificate"
+        },
+        {
+          "label": "Zenodo archive, lengths 30–33",
+          "url": "https://doi.org/10.5281/zenodo.24841553",
+          "kind": "doi"
+        },
+        {
+          "label": "Lengths 30–33 manuscript PDF",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/download/v1.2.0/non-overlapping-codes-30-33.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Length 34 certificate proposal",
+          "url": "https://github.com/daniel-munro/leaps-in-bounds/pull/244",
+          "kind": "external"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v1.3.0",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "v1.2.0",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.2.0",
+          "date": "2026-12-04"
+        },
+        {
+          "label": "v1.1.0",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "nonoverlap-30",
+      "featured": true
+    },
+    {
+      "slug": "bell-setting-saturation",
+      "title": "Bell behaviors requiring every Bob setting",
+      "track": "Science",
+      "discipline": "Quantum foundations",
+      "scope": "Complete",
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Zambrini Cruzeiro and Gisin ask whether a quantum behavior can require all Bob settings at the extremal setting count.",
+      "statement": "For finite X,A,B ≥ 2 in the stated Bell scenario, there is a quantum behavior nonlocal with K=Aˣ−X(A−1) Bob settings, which becomes local after deleting any one setting.",
+      "math": "K=A^X-X(A-1).",
+      "summary": "The behavior demonstrates that no single setting can be dropped while preserving its nonlocality.",
+      "antecedents": "The construction uses a published facet theorem. The general Bell-facet question has a different scope.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Sharp dimension and noise bounds and the general Bell-facet question.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Zambrini Cruzeiro and Gisin, §11",
+          "url": "https://arxiv.org/html/2611.37893v1#S11"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/quantum-bob-setting-saturation",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/quantum-bob-setting-saturation/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/quantum-bob-setting-saturation/releases/download/v0.1.0/bell-settings-v0.1.0.zip",
+          "kind": "certificate"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/quantum-bob-setting-saturation/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/quantum-bob-setting-saturation/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "quantum-bob-setting-saturation"
+    },
+    {
+      "slug": "ldoi-discrimination",
+      "title": "Sharp local discrimination of LDOI ensembles",
+      "track": "Science",
+      "discipline": "Quantum information",
+      "scope": "Complete",
+      "relatedScopes": [
+        "Reproduction"
+      ],
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "What LOCC discrimination probabilities are achievable for orthonormal LDOI ensembles?",
+      "statement": "The written note proves a sharp uniform one-half LOCC guarantee with equality cases and determines the exact optimum for balanced off-diagonal blocks. Its Fourier one-half result independently reproduces an earlier result.",
+      "math": "P_{\\mathrm{LOCC}}\\ge \\tfrac12.",
+      "summary": "The optimum quantifies how reliably separated parties can identify a quantum state through local measurements and classical communication.",
+      "antecedents": "The Fourier reproduction credits trureturing. The broader weighted-filter and balanced results are tracked separately in the same project.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "General unbalanced ensembles and the precise boundary with PPT measurements.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Johnston and Russo",
+          "url": "https://arxiv.org/abs/2604.12808"
+        },
+        {
+          "label": "Earlier Fourier result",
+          "url": "https://www.trureturing.org/research/johnston-russo-2026-fourier-ldoi-locc-tightness/"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/ldoi-local-discrimination",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/ldoi-local-discrimination/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/ldoi-local-discrimination/releases/download/v0.1.0/ldoi-discrimination-v0.1.0.zip",
+          "kind": "certificate"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/ldoi-local-discrimination/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/ldoi-local-discrimination/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "ldoi-local-discrimination"
+    },
+    {
+      "slug": "weighted-phylogenies",
+      "title": "Extremal counts of weighted rooted phylogenies",
+      "track": "Science",
+      "discipline": "Computational biology",
+      "scope": "Complete",
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Which rooted binary tree shape admits the most weighted isomorphism classes at fixed leaf count and weight?",
+      "statement": "For fixed leaf count n and positive integer total leaf weight s>n, the caterpillar uniquely maximizes the count of positive-weighted rooted unordered binary tree isomorphism classes. The note also gives the minimum-cherry classification.",
+      "math": "s>n",
+      "summary": "Different weights can become indistinguishable under symmetries of the tree. The caterpillar has the most distinct assignments in the stated model.",
+      "antecedents": "Shiff and Rosenberg’s counting question motivates the result. The conclusions concern combinatorial shapes.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "General degree profiles and empirical implications.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Shiff and Rosenberg, counting weighted rooted trees",
+          "url": "https://doi.org/10.1016/j.dam.2025.10.053"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/weighted-phylogeny-extrema",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/weighted-phylogeny-extrema/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/weighted-phylogeny-extrema/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/weighted-phylogeny-extrema/releases/download/v0.1.0/weighted-phylogenies-v0.1.0.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/weighted-phylogeny-extrema/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "weighted-phylogeny-extrema"
+    },
+    {
+      "slug": "reduced-shear",
+      "title": "Reduced-shear identifiability and stability",
+      "track": "Science",
+      "discipline": "Astrophysics",
+      "scope": "Complete",
+      "formal": "None",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Can finitely many bin-averaged measurements identify the lens in the fixed-calibration reduced-shear model?",
+      "statement": "For any prescribed two distinct subcritical convergences and finite bin count, suitable known smooth, linearly independent and strictly stochastically ordered efficiency densities give identical mean reduced shear. The v0.1.1 supplement gives a sharp inverse stability exponent in a shared additive efficiency-shift model.",
+      "math": null,
+      "summary": "Even well-ordered source bins can agree on the averaged signal for different underlying parameters.",
+      "antecedents": "Seitz and Schneider’s higher-moment treatment is credited. The collisions and stability results concern synthetic calibration models.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Survey validation, selection effects and spatially varying calibration.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-04",
+      "sources": [
+        {
+          "label": "Seitz and Schneider, weak lensing with a redshift distribution",
+          "url": "https://arxiv.org/abs/astro-ph/9601079"
+        },
+        {
+          "label": "Bradač, Lombardi and Schneider, mass-sheet degeneracy",
+          "url": "https://arxiv.org/abs/astro-ph/0405357"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/reduced-shear-identifiability",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/reduced-shear-identifiability/releases/tag/v0.1.1",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/reduced-shear-identifiability/releases/download/v0.1.1/shear-v0.1.1.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.1",
+          "url": "https://github.com/Govindest/reduced-shear-identifiability/releases/tag/v0.1.1",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/reduced-shear-identifiability/releases/tag/v0.1.0",
+          "date": "2026-12-04"
+        }
+      ],
+      "repo": "reduced-shear-identifiability"
+    },
+    {
+      "slug": "kinetics-connectivity",
+      "title": "Connectivity in rank-one chemical kinetics",
+      "track": "Science",
+      "discipline": "Mathematical kinetics",
+      "scope": "Complete",
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "How many components can the set of positive parameters enabling multistationarity have?",
+      "statement": "In the stated rank-one model the log-ratio chamber bound controls witness components. The nonempty two-species positive-conservation enabling region with at most three active terms is connected. A three-variable signed-polynomial example attains two components.",
+      "math": null,
+      "summary": "The proof uses the geometry of parameter space to decide when one multistationary scenario can be varied continuously into another.",
+      "antecedents": "McClure–Shiu and Telek–Feliu motivate the question. The sharpness example is scoped to signed-polynomial models.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Larger models, more active terms and experimental implications.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "McClure and Shiu",
+          "url": "https://arxiv.org/abs/2303.03960"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/formal-kinetics-connectivity",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/formal-kinetics-connectivity/releases/tag/v0.1.1",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/formal-kinetics-connectivity/releases/download/v0.1.1/kinetics-v0.1.1.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.1",
+          "url": "https://github.com/Govindest/formal-kinetics-connectivity/releases/tag/v0.1.1",
+          "date": "2026-12-05"
+        },
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/formal-kinetics-connectivity/releases/tag/v0.1.0",
+          "date": "2026-12-05"
+        }
+      ],
+      "repo": "formal-kinetics-connectivity"
+    },
+    {
+      "slug": "structured-sensing",
+      "title": "Optimal cyclic schedules for structured sensing",
+      "track": "Science",
+      "discipline": "Control and sensing",
+      "scope": "Complete",
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Which observation schedule minimizes steady-state uncertainty under fixed quotas?",
+      "statement": "For three independent unit-process-variance scalar random walks with common observation variance r and cyclic quotas (3m,2m,m), ABAABC repeated is uniquely optimal up to rotation through the sufficient cubic-root boundary specified in the note. Within six slots, the first switch to ABABAC is in [9.2172455034, 9.2172455036]. In the normalized scalar random-walk model with unit process variance, the all-period guarantee is for 0 < r ≤ ρ, where ρ is the unique root of 1 − 30r − 73r² + 30r³ in (0.031, 0.032).",
+      "math": "r_{6}\\in[9.2172455034,\\ 9.2172455036].",
+      "summary": "An exact comparison gives the best repeating order for these sensors in the stated noise regime.",
+      "antecedents": "Related scalar indexability and resource-constrained scheduling results use different constraints or objectives.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "First transition when longer periods are allowed, other quotas and measurements on real sensing systems.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-05",
+      "sources": [
+        {
+          "label": "Dance and Silander",
+          "url": "https://www.jmlr.org/papers/v20/17-185.html"
+        },
+        {
+          "label": "Liu et al.",
+          "url": "https://arxiv.org/abs/1305.5601"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/structured-sensing-optimality",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/structured-sensing-optimality/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/structured-sensing-optimality/releases/download/v0.1.0/mathlab-structured-sensing-v0.1.0.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/structured-sensing-optimality/releases/tag/v0.1.0",
+          "date": "2026-12-05"
+        }
+      ],
+      "repo": "structured-sensing-optimality"
+    },
+    {
+      "slug": "greedy-bh",
+      "title": "Improved coefficients for greedy Bₕ sequences",
+      "track": "Mathematics",
+      "discipline": "Additive combinatorics",
+      "scope": "Complete",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Can the leading upper coefficient for the positive-order greedy Bₕ sequence be decreased uniformly at each fixed order?",
+      "statement": "For each fixed h≥3, the greedy sequence starting at zero satisfies aₕ(n)≤(Cₕ−Dₕ)n^(2h−1)+Kₕn^(2h−2) for some Kₕ≥0 and every sufficiently large n, with the coefficients below.",
+      "math": "C_h=\\frac{1}{(h-2)!(h+1)!},\\qquad D_h=\\frac{h-1}{4^h2^{h-1}h!(h-1)!}.",
+      "summary": "Counting which sums can block the next greedy choice removes a positive portion of the earlier upper coefficient.",
+      "antecedents": "The manuscript credits earlier coefficient bounds for greedy Bₕ sets.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Local replay and Palomar mechanical verification passed. The public editorial report records uncertainty about the independence and scope of the Claude review.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Sharper coefficients and growth rates remain open.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-11-28",
+      "sources": [
+        {
+          "label": "Kevin O’Bryant, bounds for greedy B_h sets",
+          "url": "https://arxiv.org/abs/2312.10910"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/greedy-bh-coefficient",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/greedy-bh-coefficient/releases/tag/v1.0.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/greedy-bh-coefficient/releases/download/v1.0.0/manuscript.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v1.0.0",
+          "url": "https://github.com/Govindest/greedy-bh-coefficient/releases/tag/v1.0.0",
+          "date": "2026-11-28"
+        }
+      ],
+      "repo": "greedy-bh-coefficient",
+      "registry": [
+        "PALOMAR-2026-12-05-000076"
+      ]
+    },
+    {
+      "slug": "gowers-long",
+      "title": "Gowers–Long fixed-width theorems",
+      "track": "Mathematics",
+      "discipline": "Extremal combinatorics",
+      "scope": "Partial",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "How long can a 2-increasing sequence of triples be inside a rectangular box?",
+      "statement": "For every natural n, F(3,n,n)=⌊8n/5⌋ and F(4,n,n)=2n−(n mod 2). The width-four upper bound F(4,m,n)≤m+n holds for all natural m,n. A later triple in a 2-increasing list exceeds each earlier triple in at least two coordinates.",
+      "math": "F(3,n,n)=\\lfloor8n/5\\rfloor,\\qquad F(4,n,n)=2n-(n\\bmod 2).",
+      "summary": "Narrow boxes can be solved exactly, providing examples and constraints for the general growth problem.",
+      "antecedents": "Gowers and Long pose the increasing tuple problem. The release credits the earlier construction mechanisms.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "General cubic-box conjecture and exact width-five formulas. The permanent registration currently covers width three.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "label": "Gowers and Long, increasing tuples",
+          "url": "https://arxiv.org/abs/1609.08688"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/gowers-long-fixed-width",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/gowers-long-fixed-width/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/gowers-long-fixed-width/releases/download/v0.1.0/fixed_width.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "url": "https://github.com/Govindest/gowers-long-fixed-width/releases/tag/v0.1.0",
+          "date": "2026-11-29"
+        }
+      ],
+      "repo": "gowers-long-fixed-width",
+      "registry": [
+        "PALOMAR-2026-12-05-000075"
+      ],
+      "preflight": [
+        {
+          "label": "Width four",
+          "commit": "96fbd3a3b1d6a03ef85e895b50da82563f13da95",
+          "config": "comparator-width-four.json",
+          "run": "47550620020",
+          "names": [
+            "GowersWidthFourPalomar.width_four_exact",
+            "GowersWidthFourPalomar.width_four_rectangular_upper"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "coclass-two",
+      "title": "A second-center counterexample for coclass two",
+      "track": "Mathematics",
+      "discipline": "Group theory",
+      "scope": "Complete",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Does the proposed inclusion of the second-center order-p elements in the third lower-central term hold for a two-generator group of coclass two?",
+      "statement": "For every odd prime p there is a two-generator group of order p^(p+3) and class p+1 meeting the stated hypotheses whose cyclic generator has p-th power in Ω₁(Z₂(G)) but outside γ₃(G).",
+      "math": "\\Omega_1(Z_2(G))\\not\\subseteq\\gamma_3(G).",
+      "summary": "A family of unipotent semidirect products gives counterexamples uniformly in the odd prime.",
+      "antecedents": "Ruscitti’s question supplies the hypotheses. The v2 manuscript also develops a separately scoped arbitrary-coclass classification.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "The formal registration covers the odd-prime counterexample. The larger classification has separate verification scope.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Ruscitti, MathOverflow 165301",
+          "url": "https://mathoverflow.net/questions/165301"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/coclass-two-counterexample",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/coclass-two-counterexample/releases/tag/v2.0.0",
+          "kind": "release"
+        },
+        {
+          "label": "Download reproducibility archive",
+          "url": "https://github.com/Govindest/coclass-two-counterexample/releases/download/v2.0.0/coclass-two-counterexample-v2.0.0.tar.gz",
+          "kind": "certificate"
+        },
+        {
+          "label": "Download manuscript PDF",
+          "url": "https://github.com/Govindest/coclass-two-counterexample/releases/download/v2.0.0/coclass-two-expanded.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v2.0.0",
+          "url": "https://github.com/Govindest/coclass-two-counterexample/releases/tag/v2.0.0",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "v1.0.0",
+          "url": "https://github.com/Govindest/coclass-two-counterexample/releases/tag/v1.0.0",
+          "date": "2026-12-03"
+        }
+      ],
+      "repo": "coclass-two-counterexample",
+      "registry": [
+        "PALOMAR-2026-12-03-000069"
+      ]
+    },
+    {
+      "slug": "six-pole-nonuniqueness",
+      "title": "A six-pole counterexample to uniqueness",
+      "track": "Mathematics",
+      "discipline": "Analysis",
+      "scope": "Complete",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Are conjugate-paired partial-fraction pole parameters determined by their real parts and proportional coefficients?",
+      "statement": "Two distinct configurations of six conjugate-paired pole parameters in the open left half-plane have identical corresponding real parts and proportional normalized coefficients with a positive real multiplier. The registered exact instance refutes the captured uniqueness statement.",
+      "math": null,
+      "summary": "The rational-box certificate proves two different pole configurations collide under the proposed invariants.",
+      "antecedents": "The result addresses Dunham’s original and updated formulations. The family extension is a separate scope in the same project.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "Whether a collision is possible with four or five poles.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-12-03",
+      "sources": [
+        {
+          "label": "Dunham, MathOverflow 178616",
+          "url": "https://mathoverflow.net/questions/178616"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/partial-fraction-six-pole",
+          "kind": "source"
+        },
+        {
+          "label": "Manuscript PDF",
+          "url": "https://github.com/Govindest/partial-fraction-six-pole/blob/40e178f282bf54524b9371a0d184002f9d0fc863/manuscript/main.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [],
+      "repo": "partial-fraction-six-pole",
+      "registry": [
+        "PALOMAR-2026-12-03-000101"
+      ]
+    },
+    {
+      "slug": "erdos-340",
+      "title": "A strict cubic bound for the Mian–Chowla sequence",
+      "track": "Mathematics",
+      "discipline": "Additive combinatorics",
+      "scope": "Partial",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Erdős Problem 340 asks for the growth exponent of the positive greedy Sidon sequence.",
+      "statement": "For the positive one-based Mian–Chowla sequence the normalized cubic coefficient has strict limsup below 1−1/200000. This is the exact 5 ppm improvement.",
+      "math": "\\limsup_{n\\to\\infty}\\frac{6a_n}{n^3}<1-\\frac1{200000}.",
+      "summary": "The proof improves the constant in a cubic upper bound without deciding the sequence’s growth exponent.",
+      "antecedents": "The note credits Jia’s earlier cubic coefficient and Stöhr’s work. Priority remains provisional pending full source comparison.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "The original growth exponent remains open.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-11-28",
+      "sources": [
+        {
+          "label": "Erdős Problem 340",
+          "url": "https://www.erdosproblems.com/340"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/erdos-340-cubic-bound",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/erdos-340-cubic-bound/releases/tag/baseline-v1",
+          "kind": "release"
+        },
+        {
+          "label": "Manuscript PDF",
+          "url": "https://github.com/Govindest/erdos-340-cubic-bound/blob/253c277cb7b1a39d5a8b5022c00a768c3bcdc3d1/manuscript.pdf",
+          "kind": "pdf"
+        }
+      ],
+      "versions": [
+        {
+          "label": "baseline-v1",
+          "url": "https://github.com/Govindest/erdos-340-cubic-bound/releases/tag/baseline-v1",
+          "date": "2026-11-28"
+        }
+      ],
+      "repo": "erdos-340-cubic-bound",
+      "preflight": [
+        {
+          "label": "Strict 5 ppm coefficient bound",
+          "commit": "a247ae28344b7b6c9f3c7114baccd8519350f5cf",
+          "config": "comparator.json",
+          "run": "47552989028",
+          "names": [
+            "Erdos340Palomar.strict_coefficient_bound"
+          ]
+        }
+      ],
+      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending."
+    },
+    {
+      "slug": "bala-supercongruence",
+      "title": "Bala’s generalized binomial supercongruence",
+      "track": "Mathematics",
+      "discipline": "Number theory",
+      "scope": "Known result",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Peter Bala’s OEIS conjecture compares an explicit binomial expression at consecutive prime powers.",
+      "statement": "For all m∈ℤ, k>0, primes p≥5 and r≥2, the displayed binomial expression has the stated prime-power congruence, including signed upper indices.",
+      "math": "u_{m,k}(p^r)\\equiv u_{m,k}(p^{r-1})\\pmod{p^{3r+3}},\\quad u_{m,k}(n)=\\binom{(m+2)n}{(k+1)n}-\\binom{m}{k}\\binom{(m+2)n}{n}.",
+      "summary": "The Lean theorem treats the full stated prime-power domain, beyond the narrower public accepted specialization.",
+      "antecedents": "The source question is Peter Bala’s A357508. The project credits the original conjecture and prime-power congruence literature.",
+      "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
+      "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
+      "humanReview": "No public human peer review is documented in the cited artifact.",
+      "open": "The accepted LeftToSolve proof covers a narrower instance.",
+      "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
+      "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
+      "date": "2026-11-29",
+      "sources": [
+        {
+          "label": "Peter Bala, OEIS A357508",
+          "url": "https://oeis.org/A357508"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/bala-supercongruence",
+          "kind": "source"
+        },
+        {
+          "label": "Published research package",
+          "url": "https://github.com/Govindest/bala-supercongruence/releases/tag/v1.0.0",
+          "kind": "release"
+        },
+        {
+          "label": "Accepted narrower Lean result",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/55834",
+          "kind": "external"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v1.0.0",
+          "url": "https://github.com/Govindest/bala-supercongruence/releases/tag/v1.0.0",
+          "date": "2026-11-29"
+        }
+      ],
+      "repo": "bala-supercongruence",
+      "registry": [
+        "PALOMAR-2026-11-29-000122"
+      ]
+    }
+  ],
+  "open": [
+    {
+      "slug": "rainbow-matching-open",
+      "title": "Unrestricted rainbow matching",
+      "track": "Mathematics",
+      "discipline": "Combinatorics",
+      "question": "Determine the sharp asymmetric offset beyond the proved half range.",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/193194",
+      "related": "rainbow-half-range"
+    },
+    {
+      "slug": "ouyang-all-primes",
+      "title": "Ouyang’s all-prime conjecture",
+      "track": "Mathematics",
+      "discipline": "Additive combinatorics",
+      "question": "Remove the sufficiently-large-prime restriction from the one-sided sumset bound.",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/193195",
+      "related": "ouyang-restricted-sumsets"
+    },
+    {
+      "slug": "gowers-long-cube",
+      "title": "The general Gowers–Long problem",
+      "track": "Mathematics",
+      "discipline": "Extremal combinatorics",
+      "question": "Determine the correct growth of 2-increasing sequences when all three sides grow together.",
+      "url": "https://arxiv.org/abs/1609.08688",
+      "related": "gowers-long"
+    },
+    {
+      "slug": "non-overlap-larger-lengths",
+      "title": "Analytic optima for non-overlapping codes",
+      "track": "Science",
+      "discipline": "Information theory",
+      "question": "Find general upper and enumeration formulas beyond the exact certified lengths.",
+      "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0",
+      "related": "nonoverlapping-codes"
+    }
+  ],
+  "formal": [
+    {
+      "slug": "bala-supercongruence",
+      "id": "PALOMAR-2026-11-29-000122",
+      "version": 1,
+      "commit": "d123423ddc52ead576ae182643b86f6495fe1a4a",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000122&version=1",
+      "registeredAt": "2026-11-29T20:34:28Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "BalaGeneral.bala_conjecture",
+        "BalaGeneral.scaled_choose_expansion",
+        "BalaGeneral.special_a357508"
+      ],
+      "challenge": "https://github.com/Govindest/bala-supercongruence/blob/d123423ddc52ead576ae182643b86f6495fe1a4a/Challenge.lean",
+      "solution": "https://github.com/Govindest/bala-supercongruence/blob/d123423ddc52ead576ae182643b86f6495fe1a4a/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/46281273809",
+      "code": "theorem scaled_choose_expansion (p : ℕ) (hp : Nat.Prime p) (hp5 : 5 ≤ p)\n    (r : ℕ) (hr : 2 ≤ r) :\n    ∃ C : ZMod (p^(3*r+3)),\n      (p : ZMod (p^(3*r+3)))^3 * C = 0 ∧\n      ∀ (A : ℤ) (B : ℕ),\n        (scaledChoose A B (p^r) : ZMod (p^(3*r+3))) =\n          (scaledChoose A B (p^(r-1)) : ZMod (p^(3*r+3))) *\n            (1 + C * (cubic A B : ZMod (p^(3*r+3))))\n\ntheorem bala_conjecture (m : ℤ) (k : ℕ) (_hk : 0 < k)\n    (p : ℕ) (hp : Nat.Prime p) (hp5 : 5 ≤ p) (r : ℕ) (hr : 2 ≤ r) :\n    bala m k (p^r) ≡ bala m k (p^(r-1)) [ZMOD (p : ℤ)^(3*r+3)]\n\ntheorem special_a357508 (n : ℕ) :\n    bala 2 1 n = ((4*n).choose (2*n) : ℤ) - 2*((4*n).choose n : ℤ)",
+      "scope": "Lean verifies Peter Bala's full OEIS A357508 prime-power conjecture over signed upper indices, including p = 5 and r = 2. A uniform cubic correction for adjacent prime-power scales gives the congruence modulo p^(3r+3) by cancellation between the two binomial terms. The proof uses finite rings, unit blocks and an exact signed binomial identity. The congruence also follows from published p-adic expansions and a prior quotient-cancellation lemma."
+    },
+    {
+      "slug": "coclass-two",
+      "id": "PALOMAR-2026-12-03-000069",
+      "version": 1,
+      "commit": "de6712e9c320e361fa70a4923b8858d3e214bcb9",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000069&version=1",
+      "registeredAt": "2026-12-03T14:18:55Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "CoclassTwo.AllPrime.second_center_counterexample"
+      ],
+      "challenge": "https://github.com/Govindest/coclass-two-counterexample/blob/de6712e9c320e361fa70a4923b8858d3e214bcb9/all-prime/Challenge.lean",
+      "solution": "https://github.com/Govindest/coclass-two-counterexample/blob/de6712e9c320e361fa70a4923b8858d3e214bcb9/all-prime/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47028516669",
+      "code": "theorem second_center_counterexample (p : ℕ) [Fact p.Prime] (hp : p ≠ 2) :\n    ∃ (G : Type) (group : Group G), letI := group\n      ∃ finite : Finite G, letI := finite\n      IsPGroup p G ∧\n      Nat.card G = p ^ (p + 3) ∧\n      Group.rank G = 2 ∧\n      Group.nilpotencyClass G + 2 = p + 3 ∧\n      (¬ ∀ x y : G, ∃ c ∈ ⁅Subgroup.closure ({x, y} : Set G),\n        Subgroup.closure ({x, y} : Set G)⁆, x ^ p * y ^ p = (x * y) ^ p * c ^ p) ∧\n      (¬ commutator G ≤\n        Subgroup.closure (Set.range fun g : G => g ^ p)) ∧\n      Subgroup.centralizer\n        (((Subgroup.center (frattini G)).map (frattini G).subtype :\n          Subgroup G) : Set G) = frattini G ∧\n      Nonempty (((Subgroup.upperCentralSeries G 2).map\n          (QuotientGroup.mk' (Subgroup.center G))) ≃*\n        (Multiplicative (ZMod p) × Multiplicative (ZMod p))) ∧\n      (¬ Subgroup.closure {g : G |\n        g ∈ Subgroup.upperCentralSeries G 2 ∧ g ^ p = 1} ≤\n        (⊤ : Subgroup G).lowerCentralSeries 2)",
+      "scope": "For every odd prime p there is a finite two-generator p-group of order p^(p+3) and class p+1 satisfying the nonregularity, nonpowerfulness, Frattini-centralizer and second-center quotient hypotheses in MathOverflow question 165301 whose second center has an element of order p outside the third lower central subgroup."
+    },
+    {
+      "slug": "six-pole-nonuniqueness",
+      "id": "PALOMAR-2026-12-03-000101",
+      "version": 1,
+      "commit": "40e178f282bf54524b9371a0d184002f9d0fc863",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000101&version=1",
+      "registeredAt": "2026-12-03T18:34:26Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "MO178616Proof.six_pole_disproof"
+      ],
+      "challenge": "https://github.com/Govindest/partial-fraction-six-pole/blob/40e178f282bf54524b9371a0d184002f9d0fc863/lean/Challenge.lean",
+      "solution": "https://github.com/Govindest/partial-fraction-six-pole/blob/40e178f282bf54524b9371a0d184002f9d0fc863/lean/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47131584701",
+      "code": "theorem MO178616Proof.six_pole_disproof :\n    ¬ (∀ p m : ℕ, 0 < p → 2 * m ≤ p →\n      let realPartBlock (i : ℕ) := if i < 2 * m then i / 2 else i - m\n      let admissible (s : Fin p → ℂ) :=\n        (∀ i, (s i).re < 0) ∧\n        (∀ i j, (s i).re = (s j).re ↔ realPartBlock i.val = realPartBlock j.val) ∧\n        (∀ i, 2 * m ≤ i.val → (s i).im = 0) ∧\n        (∀ i j, i.val < 2 * m → i.val % 2 = 0 → j.val = i.val + 1 →\n          0 < (s i).im ∧ s j = star (s i))\n      let inverseCoefficient (s : Fin p → ℂ) (i : Fin p) :=\n        s i * ∏ j ∈ Finset.univ.erase i, (s j ^ 2 - s i ^ 2)\n      ∀ s t : Fin p → ℂ, admissible s → admissible t →\n        (∀ i, (s i).re = (t i).re) → s ≠ t →\n          ¬ ∃ σ : ℝ, σ ≠ 0 ∧ ∀ i, inverseCoefficient s i = (σ : ℂ) * inverseCoefficient t i)",
+      "scope": "Two admissible and distinct sextuples of conjugate-paired pole parameters in the open left half-plane share all corresponding real parts. The reciprocal normalized partial-fraction coefficients of the first sextuple are a common strictly positive real multiple of those of the second. Lean checks the rational contraction certificate and the exact statement linkage."
+    },
+    {
+      "slug": "rainbow-thresholds",
+      "id": "PALOMAR-2026-12-04-000021",
+      "version": 1,
+      "commit": "abc49c714178ec50a57cee86f3038e17be1e7398",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000021&version=1",
+      "registeredAt": "2026-12-04T07:16:22Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "SharpRainbowMatching.exact_three_family_three_part"
+      ],
+      "challenge": "https://github.com/Govindest/sharp-rainbow-matching/blob/abc49c714178ec50a57cee86f3038e17be1e7398/palomar/Challenge.lean",
+      "solution": "https://github.com/Govindest/sharp-rainbow-matching/blob/abc49c714178ec50a57cee86f3038e17be1e7398/palomar/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47266658179",
+      "code": "theorem exact_three_family_three_part :\n    ∀ n : ℕ, 3 ≤ n →\n      IsLeast\n        {c : ℕ | ∀ F : Fin 3 → Finset (Fin 3 → Fin n),\n          (∀ i, c + i.val * n^2 < (F i).card) →\n          ∃ e : Fin 3 → Fin 3 → Fin n, (∀ i, e i ∈ F i) ∧\n            ∀ j, Function.Injective (fun i => e i j)}\n        (if n = 3 then 6 else if n = 4 then 8 else if n = 5 then 12 else 3*n-2)",
+      "scope": "For every integer n at least 3, the least nonnegative strict offset c guaranteeing a rainbow matching in three families in [n]^3 of sizes greater than c, c+n^2, and c+2n^2 is 6, 8, and 12 at n=3, 4, and 5, respectively, and 3n-2 for n at least 6."
+    },
+    {
+      "slug": "gowers-long",
+      "id": "PALOMAR-2026-12-05-000075",
+      "version": 1,
+      "commit": "400682f22fd1943c54ce0c2c8c3f280ba4cde67d",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000075&version=1",
+      "registeredAt": "2026-12-05T18:13:11Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "GowersWidthThreePalomar.width_three_exact"
+      ],
+      "challenge": "https://github.com/Govindest/gowers-long-fixed-width/blob/400682f22fd1943c54ce0c2c8c3f280ba4cde67d/Challenge.lean",
+      "solution": "https://github.com/Govindest/gowers-long-fixed-width/blob/400682f22fd1943c54ce0c2c8c3f280ba4cde67d/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47546764444",
+      "code": "theorem width_three_exact (n : ℕ) :\n    rectangularMaximalLength 3 n n = 8 * n / 5",
+      "scope": "This formalization proves that the maximum length of a two-increasing sequence in a box of side lengths 3, n, and n is floor(8n/5)."
+    },
+    {
+      "slug": "greedy-bh",
+      "id": "PALOMAR-2026-12-05-000076",
+      "version": 1,
+      "commit": "7b5dcf8612e214688a7d702aad852386c4b7b40e",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000076&version=1",
+      "registeredAt": "2026-12-05T18:23:02Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kernels": [
+        "Lean",
+        "nanoda",
+        "con-ron"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "GreedyBhPalomar.fixed_order_bound"
+      ],
+      "challenge": "https://github.com/Govindest/greedy-bh-coefficient/blob/7b5dcf8612e214688a7d702aad852386c4b7b40e/Challenge.lean",
+      "solution": "https://github.com/Govindest/greedy-bh-coefficient/blob/7b5dcf8612e214688a7d702aad852386c4b7b40e/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47547202490",
+      "code": "theorem fixed_order_bound (h : ℕ) (hh : 3 ≤ h) :\n    ∃ K : ℝ, 0 ≤ K ∧ ∃ N : ℕ, ∀ n ≥ N,\n      (greedy h n : ℝ) ≤ (ballotCoefficient h - boxCoefficient h) * (n : ℝ)^degree h\n        + K * (n : ℝ)^(degree h - 1)",
+      "scope": "For each fixed integer h at least 3, the nth term of the greedy B_h sequence is eventually bounded above by the difference of the ballot and box coefficients times n raised to the degree, plus an error of one lower degree with a nonnegative coefficient."
+    }
+  ]
+}
