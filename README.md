@@ -43,3 +43,13 @@ Import this repository in Vercel using Next.js and Node.js 24. Use the repositor
 Set `SITE_URL` to the verified HTTPS canonical origin in **Production** and redeploy after binding the domain. The sitemap and indexing directives enable indexing when the origin is configured. Leave `SITE_URL` unset in preview deployments. For a private staging preview, enable Vercel Deployment Protection. The application does not need API keys or access to MathLab research infrastructure.
 
 Test direct entry to a research permalink, a BibTeX download, and the sitemap after deployment. Historical versions remain accessible from the project pages and the linked archives.
+
+### Production and review workflow
+
+The Vercel project uses the free Hobby workspace and deploys the GitHub repository's `main` branch. Production uses Vercel's automatically provided canonical hostname if `SITE_URL` is unset. An explicit HTTPS `SITE_URL` in the Production environment takes precedence if a custom domain is attached. Run `MATHLAB_TEST_URL=https://mathlab-research.vercel.app npm test` for the live browser checks.
+
+The scheduled **Prepare public evidence updates** workflow creates a review artifact with a diff for pinned Palomar records and unlisted public GitHub releases. Its token is read-only. Changes to `main` deploy after they are approved and committed by a maintainer. Use Vercel's Deployments screen to roll back a release if necessary, and revert the corresponding Git commit to keep later deployments consistent.
+
+Publication processes can hand off a JSON array of **already public** events to `node scripts/prepare-updates.mjs /path/to/public-events.json`. Each event requires `project` (a catalogue slug), `kind` (Release, Formal verification, Registration, Preprint, Archive, External review, Correction, or Priority assessment), `date` (ISO day), and `evidence` (a public source URL). The command checks the URL and emits a review-only record. Submit a reviewed catalogue change for the exact result and its evidence. Private approval notes and staff correspondence stay in their existing private systems. Use dated history entries for public corrections or reassessments and retain previous version links.
+
+Run `npm run verify:public` to scan exported text for private paths, intake links, and common credential signatures before deployment.

@@ -11,7 +11,9 @@
     "validate": "node scripts/sync.mjs --check",
     "test": "playwright test",
     "links": "node scripts/check-links.mjs",
-    "preview": "python3 -m http.server 4177 --bind 127.0.0.1 --directory out"
+    "preview": "python3 -m http.server 4177 --bind 127.0.0.1 --directory out",
+    "verify:public": "node scripts/check-public-output.mjs",
+    "prepare:updates": "node scripts/prepare-updates.mjs"
   },
   "keywords": [],
   "type": "module",

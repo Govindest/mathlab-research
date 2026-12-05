@@ -16,5 +16,7 @@ jobs:
       - run: npm ci
       - run: npm run validate
       - run: npm run build
+      - run: npm run verify:public
+
       - run: npx playwright install --with-deps chromium
       - run: npm test

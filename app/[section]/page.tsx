@@ -5,9 +5,12 @@ import Methodology from '@/content/methodology.mdx';
 import Catalogue from '@/components/catalogue';
 import { FormalRecord } from '@/components/formal-record';
 import { PublishedDate, ResearchCard, SectionHeader, TextLink } from '@/components/research';
-import { findProject, formal, open, projects, route, siteUrl } from '@/lib/research';
+import { findProject, formal, open, projects, route, siteUrl, statistics } from '@/lib/research';
 
 const pages = {
+  proofs: ['Proofs and certificates','Proof Library','Search public results, then inspect the full proofs, certificates and replay instructions.'],
+  conjectures: ['Original research questions','Conjecture Index','Source questions and the exact scope covered in the MathLab catalogue.'],
+  statistics: ['Catalogue coverage','Research Statistics','Counts from the approved public manifest. Categories can overlap.'],
   catalogue: ['Research index','Complete research catalogue','Search public projects by programme, question, evidence or publication status.'],
   mathematics: ['Research programme','Mathematical Discovery','Proofs, counterexamples and scoped results on mathematical questions.'],
   science: ['Research programme','Scientific Discovery','Mathematical and computational results across scientific disciplines.'],
@@ -43,27 +46,53 @@ function Verification(){
 function Publications(){
  return <>
    <section className="content-section first-section"><h2>Permanent registry entries</h2><ul className="line-list">{formal.map(r=><li key={r.id}><Link href={route(r.slug)}>{findProject(r.slug)?.title}</Link><a href={r.registryUrl}>{r.id} ↗</a></li>)}</ul></section>
+   <section className="content-section"><h2>Public submissions awaiting a decision</h2><ul className="line-list">{projects.flatMap(p=>(p.pending??[]).map(s=><li key={s.url}><Link href={route(p.slug)}>{p.title}</Link><a href={s.url}>{s.label} ↗</a></li>))}</ul></section>
    <section className="content-section"><h2>Research packages</h2><ul className="release-list">{projects.map(p=><li key={p.slug}><div><h3><Link href={route(p.slug)}>{p.title}</Link></h3><p>{p.publicationDetail??p.verification}</p></div><div className="release-links">{p.artifacts.filter(a=>['release','doi','pdf'].includes(a.kind)).slice(0,3).map(a=><a key={a.url} href={a.url}>{a.kind==='release'?'Release':a.kind==='pdf'?'PDF':'Zenodo DOI'} ↗</a>)}<a href={'/cite/'+p.slug+'.bib'} download={p.slug+'.bib'}>BibTeX ↓</a></div></li>)}</ul></section>
  </>;
 }
 function Timeline(){
  const events=[...projects.flatMap(p=>p.versions.length?p.versions.map(v=>({date:v.date,title:p.title,label:v.label+' release',url:v.url,slug:p.slug})):[{date:p.date,title:p.title,label:'Public project',url:p.artifacts[0].url,slug:p.slug}]),
+   ...projects.flatMap(p=>(p.history??[]).map(h=>({date:h.date,title:p.title,label:h.kind,url:h.url,slug:p.slug}))),
    ...formal.map(r=>({date:r.registeredAt.slice(0,10),title:findProject(r.slug)!.title,label:'Palomar registration',url:r.registryUrl,slug:r.slug}))].sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
  const groups=[...new Set(events.map(e=>e.date.slice(0,7)))];
- return <div className="timeline">{groups.map(month=><section key={month}><h2>{new Intl.DateTimeFormat('en',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(month+'-01'))}</h2><ol>{events.filter(e=>e.date.startsWith(month)).map(e=><li key={e.url}><PublishedDate value={e.date}/><div><Link href={route(e.slug)}>{e.title}</Link><a href={e.url}>{e.label} ↗</a></div></li>)}</ol></section>)}</div>;
+ return <div className="timeline">{groups.map(month=><section key={month}><h2>{new Intl.DateTimeFormat('en',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(month+'-01'))}</h2><ol>{events.filter(e=>e.date.startsWith(month)).map(e=><li key={e.slug+':'+e.date+':'+e.label}><PublishedDate value={e.date}/><div><Link href={route(e.slug)}>{e.title}</Link><a href={e.url}>{e.label} ↗</a></div></li>)}</ol></section>)}</div>;
 }
-function CataloguePage(){
+function CataloguePage({proofs=false}:{proofs?:boolean}){
  const rows=projects.map(p=>({
   slug:p.slug,title:p.title,track:p.track,discipline:p.discipline,scope:p.scope,relatedScopes:p.relatedScopes,formal:p.formal,
   publication:formal.some(v=>v.slug===p.slug)?'Registered':p.publication,verification:p.verification,
+  proof:proofs ? (p.artifacts.find(a=>a.kind==='certificate')??p.artifacts.find(a=>a.kind==='pdf')??p.artifacts[0]) : undefined,
   source:p.sources[0].label,date:p.date,summary:p.summary,registered:formal.some(v=>v.slug===p.slug),
   search:[p.title,p.discipline,p.track,p.scope,p.verification,p.formal,p.summary,p.statement,p.question,...p.sources.map(s=>s.label)].join(' ')
  })).sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
  return <><Catalogue rows={rows}/><p><a className="text-link" href="/research-inventory.json" download>Download public inventory (JSON) ↓</a></p></>;
 }
+function Statistics(){
+ const metrics = [
+   ['Complete results with provisional originality', statistics.completeOriginalProvisional],
+   ['Partial results', statistics.partial],
+   ['Exact computational results', statistics.exactComputations],
+   ['Projects with complete kernel verification in stated scope', statistics.kernelVerified],
+   ['Conditional formalizations', statistics.conditional],
+   ['Projects with supporting formal lemmas', statistics.supportingFormalization],
+   ['Public Palomar registrations', statistics.palomar],
+   ['Projects with documented independent human review', statistics.independentHuman],
+   ['Projects with documented independent AI-agent review', statistics.independentAI],
+   ['Publicly documented pending external submissions', statistics.publicPending],
+ ] as const;
+ return <><p>Counts group related statements within one project. Palomar entries and pending submissions are counted by public record. The originality category excludes known results, reproductions and exact computations.</p>
+   <dl className="statistics list">{metrics.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+   <Link className="text-link" href="/research-inventory.json">Inspect the public manifest →</Link></>;
+}
 function PageContent({section}:{section:Section}){
  switch(section){
   case 'catalogue':return <CataloguePage/>;
+  case 'proofs':return <CataloguePage proofs/>;
+  case 'conjectures':return <div className="stack">{projects.map(p=><article className="paper" key={p.slug}>
+    <p className="eyebrow">{p.discipline}</p><h2>{p.sources[0].label}</h2><p>{p.question}</p>
+    <ul className="inline-links"><li><a href={p.sources[0].url}>Original source ↗</a></li><li><Link href={route(p.slug)}>{p.title} →</Link></li></ul>
+  </article>)}</div>;
+  case 'statistics':return <Statistics/>;
   case 'mathematics':case 'science':return <div className="research-grid">{projects.filter(p=>p.track===(section==='mathematics'?'Mathematics':'Science')).map(p=><ResearchCard key={p.slug} project={p}/>)}</div>;
   case 'verification':return <Verification/>;
   case 'publications':return <Publications/>;

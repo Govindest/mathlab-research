@@ -17,6 +17,14 @@ const url = z.string().url().refine((input) => {
 const source = z.strictObject({ label: text, url });
 const asset = source.extend({ kind: z.enum(['source','release','pdf','certificate','doi','external']) });
 const version = source.extend({ date: isoDay });
+const history = z.strictObject({
+  kind:z.enum(['Correction','Scope update','Priority assessment','External review']),
+  date:isoDay,note:text,url
+});
+const assessment = z.strictObject({
+  priority:z.enum(['provisional','known','reproduction','unassessed']),
+  independentAI:z.boolean(),independentHuman:z.boolean(),humanReviewEvidence:source.optional()
+}).refine(v=>!v.independentHuman||v.humanReviewEvidence, 'Human review requires public evidence');
 const preflight = z.strictObject({label:text,commit:sha,config:text,run:z.string().regex(/^\d+$/),names:z.array(text).min(1)});
 const scope = z.enum(['Complete','Partial','Conditional','Candidate','Reproduction','Known result']);
 const project = z.strictObject({
@@ -29,7 +37,8 @@ const project = z.strictObject({
   review:text,humanReview:text,open:text,contributor:text,ai:text,date:isoDay,
   sources:z.array(source).min(1),artifacts:z.array(asset).min(1),versions:z.array(version),
   repo:slug,featured:z.boolean().optional(),registry:z.array(text).optional(),
-  preflight:z.array(preflight).optional(),publicationDetail:text.optional()
+  preflight:z.array(preflight).optional(),publicationDetail:text.optional(),
+  assessment,history:z.array(history).optional(),pending:z.array(source).optional()
 });
 const config = z.strictObject({
   schema:z.literal(1), projects:z.array(project).min(1),
@@ -118,7 +127,22 @@ for (const r of formal) {
 }
 if (formal.length !== entries.length) throw new Error('Approved registry record missing');
 if (network) await writeFile(path('registry.snapshot.json'),JSON.stringify(formal,null,2)+'\n');
-const manifest = JSON.stringify({schema:1,projects,open,formal},null,2)+'\n';
+const count = (test) => projects.filter(test).length;
+const statistics = {
+  projects: projects.length,
+  programmes: new Set(projects.map(p=>p.track)).size,
+  completeOriginalProvisional: count(p=>p.scope==='Complete' && p.assessment.priority==='provisional' && p.verification!=='Exact computation'),
+  partial: count(p=>p.scope==='Partial'),
+  exactComputations: count(p=>p.verification==='Exact computation'),
+  kernelVerified: count(p=>p.formal==='Complete' && p.verification==='Kernel checked'),
+  conditional: count(p=>p.formal==='Conditional'),
+  supportingFormalization: count(p=>p.formal==='Partial'),
+  palomar: formal.length,
+  independentHuman: count(p=>p.assessment.independentHuman),
+  independentAI: count(p=>p.assessment.independentAI),
+  publicPending: projects.reduce((total,p)=>total+(p.pending?.length??0),0),
+};
+const manifest = JSON.stringify({schema:1,projects,open,formal,statistics},null,2)+'\n';
 if (check) {
   if (await readFile(path('manifest.json'),'utf8')!==manifest) throw new Error('Run npm run sync and commit the result');
 } else await writeFile(path('manifest.json'),manifest);

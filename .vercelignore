@@ -1,0 +1,6 @@
+.env*
+.vercel
+.git
+out
+test-results
+playwright-report

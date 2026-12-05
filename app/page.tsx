@@ -1,8 +1,12 @@
+import type { Metadata } from 'next';
+import { siteUrl } from '@/lib/research';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Binary, Microscope, ShieldCheck } from 'lucide-react';
 import { ResearchCard, TextLink } from '@/components/research';
-import { projects, formal } from '@/lib/research';
+import { projects, statistics } from '@/lib/research';
+
+export const metadata: Metadata = { alternates: { canonical: siteUrl ? siteUrl + '/' : undefined } };
 
 export default function Home() {
   const picks=['rainbow-thresholds','asymmetric-css','ouyang-restricted-sumsets','nonoverlapping-codes'];
@@ -17,9 +21,9 @@ export default function Home() {
         <figcaption><span>A 2-increasing sequence in a lattice box</span><Link href="/research/gowers-long/" aria-label="Read the Gowers–Long research record"><ArrowUpRight size={17}/></Link></figcaption></figure>
     </section>
     <div className="ledger-strip"><div className="shell ledger-grid">
-      <div><span className="numeral">{projects.length}</span><span>Public project records</span></div>
-      <div><span className="numeral">{formal.length}</span><span>Palomar registrations</span></div>
-      <div><span className="numeral">2</span><span>Research programmes</span></div>
+      <div><span className="numeral">{statistics.projects}</span><span>Public project records</span></div>
+      <div><span className="numeral">{statistics.palomar}</span><span>Palomar registrations</span></div>
+      <div><span className="numeral">{statistics.programmes}</span><span>Research programmes</span></div>
     </div></div>
     <section className="shell content-section"><div className="headline-row"><div><p className="eyebrow">Research highlights</p><h2>Selected results</h2></div><TextLink href="/catalogue/">View complete catalogue</TextLink></div>
       <div className="research-grid">{picks.map(slug=><ResearchCard project={projects.find(p=>p.slug===slug)!} key={slug}/>)}</div>

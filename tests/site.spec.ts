@@ -4,7 +4,7 @@ import manifest from '../content/manifest.json' with { type: 'json' };
 
 test('all pages and public project permalinks load', async ({ request }) => {
   const routes = ['', 'catalogue', 'mathematics', 'science', 'verification', 'publications',
-    'open-research', 'methodology', 'timeline', 'about', 'contact',
+    'open-research', 'methodology', 'timeline', 'about', 'contact', 'proofs', 'conjectures', 'statistics',
     ...manifest.projects.map(project => 'research/' + project.slug)];
   for (const route of routes) {
     const path = route ? '/' + route + '/' : '/';
@@ -67,10 +67,24 @@ for (const path of ['/', '/catalogue/', '/verification/', '/research/rainbow-thr
   });
 }
 
-test('inventory export and preview indexing policy are consistent', async ({ request }) => {
+test('inventory, indexing policy, and feed are consistent', async ({ request }) => {
   const response = await request.get('/research-inventory.json');
   expect(response.ok()).toBe(true);
   expect((await response.json()).projects).toHaveLength(manifest.projects.length);
   const robots = await request.get('/robots.txt');
-  expect(await robots.text()).toMatch(/Disallow: \//);
+  const feed = await request.get('/atom.xml');
+  expect(feed.ok()).toBe(true);
+  expect(await feed.text()).toContain('<title>MathLab Research</title>');
+  const production = process.env.MATHLAB_TEST_URL;
+  if (production) {
+    const origin = new URL(production).origin;
+    expect(await robots.text()).toContain('Sitemap: '+origin+'/sitemap.xml');
+    expect(await (await request.get('/sitemap.xml')).text()).toContain(origin+'/proofs/');
+    const home = await request.get('/');
+    expect(await home.text()).toContain(origin+'/share.png');
+    expect(await home.text()).toContain('rel="canonical"');
+    expect((await request.get('/share.png')).ok()).toBe(true);
+  } else {
+    expect(await robots.text()).toMatch(/Disallow: \//);
+  }
 });

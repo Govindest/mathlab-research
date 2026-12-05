@@ -194,3 +194,7 @@ button{font:inherit;cursor:pointer}
  .formal-record dl{grid-template-columns:1fr}
 }
 @media(max-width:370px){.site-menu{grid-template-columns:repeat(2,minmax(0,1fr))}.filters{grid-template-columns:1fr}.paper,.note{padding:.85rem}}
+
+.statistics{max-width:740px;margin:1.5rem 0 1rem}
+.statistics>div{display:grid;grid-template-columns:1fr auto;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.statistics dd{font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}

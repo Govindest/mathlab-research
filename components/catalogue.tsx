@@ -3,7 +3,7 @@ import { CircleX, Search, SlidersHorizontal } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 
-type Row = { slug:string;title:string;track:string;discipline:string;scope:string;formal:string;
+type Row = { proof?:{label:string;url:string};slug:string;title:string;track:string;discipline:string;scope:string;formal:string;
   relatedScopes?:string[];publication:string;verification:string;source:string;date:string;summary:string;registered:boolean;search:string };
 const fields = [
   ['track','Programme'],['discipline','Discipline'],['scope','Result scope'],
@@ -61,7 +61,7 @@ export default function Catalogue({rows}:{rows:Row[]}) {
     <div className="result-line"><p aria-live="polite">{results.length} of {rows.length} project records</p>{keys.some(key=>filters[key])&&<button className="text-link" type="button" onClick={clear}><CircleX size={15}/>Clear filters</button>}</div>
     {results.length===0?<p className="empty-state">No records match these filters.</p>:<ul className="catalogue-results">
       {results.map(r=><li key={r.slug}><div className="row-meta"><span className="eyebrow">{r.discipline}</span><time dateTime={r.date}>{r.date}</time></div>
-        <h2><Link href={'/research/'+r.slug+'/'}>{r.title} <span aria-hidden="true">↗</span></Link></h2><p>{r.summary}</p>
+        <h2><Link href={'/research/'+r.slug+'/'}>{r.title} <span aria-hidden="true">↗</span></Link></h2><p>{r.summary}</p>{r.proof&&<a className="text-link" href={r.proof.url}>{r.proof.label} ↗</a>}
         <div className="chip-row"><span className="badge">{r.track}</span><span className="badge">{r.scope}</span><span className="badge">{r.verification}</span>{r.registered&&<span className="badge accent-badge">Palomar registered</span>}</div>
       </li>)}
     </ul>}

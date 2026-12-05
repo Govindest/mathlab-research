@@ -65,7 +65,12 @@
       "featured": true,
       "registry": [
         "PALOMAR-2026-12-04-000021"
-      ]
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "rainbow-half-range",
@@ -128,7 +133,12 @@
         }
       ],
       "repo": "rainbow-matching-half-range",
-      "featured": true
+      "featured": true,
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "ouyang-restricted-sumsets",
@@ -194,7 +204,12 @@
         }
       ],
       "repo": "ouyang-restricted-sumsets",
-      "featured": true
+      "featured": true,
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "asymmetric-css",
@@ -252,7 +267,12 @@
         }
       ],
       "repo": "asymmetric-css-dense-optima",
-      "featured": true
+      "featured": true,
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "nonoverlapping-codes",
@@ -331,7 +351,26 @@
         }
       ],
       "repo": "nonoverlap-30",
-      "featured": true
+      "featured": true,
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": false,
+        "independentHuman": false
+      },
+      "history": [
+        {
+          "kind": "Scope update",
+          "date": "2026-12-05",
+          "note": "The current release extends the exact upper bound and labelled enumeration through length 34. The archival DOI covers lengths 30–33.",
+          "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0"
+        }
+      ],
+      "pending": [
+        {
+          "label": "Leaps in Bounds #244 · open pull request",
+          "url": "https://github.com/daniel-munro/leaps-in-bounds/pull/244"
+        }
+      ]
     },
     {
       "slug": "bell-setting-saturation",
@@ -389,7 +428,12 @@
           "date": "2026-12-04"
         }
       ],
-      "repo": "quantum-bob-setting-saturation"
+      "repo": "quantum-bob-setting-saturation",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "ldoi-discrimination",
@@ -454,7 +498,12 @@
           "date": "2026-12-04"
         }
       ],
-      "repo": "ldoi-local-discrimination"
+      "repo": "ldoi-local-discrimination",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "weighted-phylogenies",
@@ -512,7 +561,12 @@
           "date": "2026-12-04"
         }
       ],
-      "repo": "weighted-phylogeny-extrema"
+      "repo": "weighted-phylogeny-extrema",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "reduced-shear",
@@ -574,7 +628,12 @@
           "date": "2026-12-04"
         }
       ],
-      "repo": "reduced-shear-identifiability"
+      "repo": "reduced-shear-identifiability",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "kinetics-connectivity",
@@ -632,7 +691,12 @@
           "date": "2026-12-05"
         }
       ],
-      "repo": "formal-kinetics-connectivity"
+      "repo": "formal-kinetics-connectivity",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "structured-sensing",
@@ -689,7 +753,12 @@
           "date": "2026-12-05"
         }
       ],
-      "repo": "structured-sensing-optimality"
+      "repo": "structured-sensing-optimality",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "greedy-bh",
@@ -745,7 +814,12 @@
       "repo": "greedy-bh-coefficient",
       "registry": [
         "PALOMAR-2026-12-05-000076"
-      ]
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": false,
+        "independentHuman": false
+      }
     },
     {
       "slug": "gowers-long",
@@ -813,7 +887,12 @@
             "GowersWidthFourPalomar.width_four_rectangular_upper"
           ]
         }
-      ]
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "coclass-two",
@@ -879,7 +958,12 @@
       "repo": "coclass-two-counterexample",
       "registry": [
         "PALOMAR-2026-12-03-000069"
-      ]
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "six-pole-nonuniqueness",
@@ -924,7 +1008,12 @@
       "repo": "partial-fraction-six-pole",
       "registry": [
         "PALOMAR-2026-12-03-000101"
-      ]
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "erdos-340",
@@ -989,7 +1078,12 @@
           ]
         }
       ],
-      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending."
+      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending.",
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false
+      }
     },
     {
       "slug": "bala-supercongruence",
@@ -1045,6 +1139,19 @@
       "repo": "bala-supercongruence",
       "registry": [
         "PALOMAR-2026-11-29-000122"
+      ],
+      "assessment": {
+        "priority": "known",
+        "independentAI": true,
+        "independentHuman": false
+      },
+      "history": [
+        {
+          "kind": "Priority assessment",
+          "date": "2026-12-05",
+          "note": "The mathematical theorem follows from previously published expansions. The public contribution is the full-domain Lean proof.",
+          "url": "https://github.com/Govindest/bala-supercongruence/blob/main/NOVELTY_AUDIT.md"
+        }
       ]
     }
   ],
@@ -1485,5 +1592,19 @@
       "code": "theorem fixed_order_bound (h : ℕ) (hh : 3 ≤ h) :\n    ∃ K : ℝ, 0 ≤ K ∧ ∃ N : ℕ, ∀ n ≥ N,\n      (greedy h n : ℝ) ≤ (ballotCoefficient h - boxCoefficient h) * (n : ℝ)^degree h\n        + K * (n : ℝ)^(degree h - 1)",
       "scope": "For each fixed integer h at least 3, the nth term of the greedy B_h sequence is eventually bounded above by the difference of the ballot and box coefficients times n raised to the degree, plus an error of one lower degree with a nonnegative coefficient."
     }
-  ]
+  ],
+  "statistics": {
+    "projects": 17,
+    "programmes": 2,
+    "completeOriginalProvisional": 11,
+    "partial": 4,
+    "exactComputations": 1,
+    "kernelVerified": 7,
+    "conditional": 1,
+    "supportingFormalization": 5,
+    "palomar": 6,
+    "independentHuman": 0,
+    "independentAI": 15,
+    "publicPending": 1
+  }
 }
