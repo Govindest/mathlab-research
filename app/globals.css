@@ -198,3 +198,11 @@ button{font:inherit;cursor:pointer}
 .statistics{max-width:740px;margin:1.5rem 0 1rem}
 .statistics>div{display:grid;grid-template-columns:1fr auto;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
 .statistics dd{font-variant-numeric:tabular-nums;font-weight:650;color:var(--accent)}
+
+.selected-discovery h3{font-size:clamp(1.65rem,2.4vw,2.4rem);line-height:1.07}
+.selected-discovery .selected-statement{color:var(--ink)}
+.selected-links{margin-top:auto;display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding-top:.5rem}
+.selected-discovery .card-bottom{margin-top:.4rem}
+.catalogue-sort{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin-block:.65rem .25rem;color:var(--muted);font-size:.82rem}
+.catalogue-sort label{font-weight:650}
+.catalogue-sort select{min-height:42px;max-width:100%;padding:.35rem .55rem;border:1px solid var(--line);background:var(--paper);color:var(--ink)}

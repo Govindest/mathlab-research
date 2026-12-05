@@ -5,7 +5,7 @@ import Methodology from '@/content/methodology.mdx';
 import Catalogue from '@/components/catalogue';
 import { FormalRecord } from '@/components/formal-record';
 import { PublishedDate, ResearchCard, SectionHeader, TextLink } from '@/components/research';
-import { findProject, formal, open, projects, route, siteUrl, statistics } from '@/lib/research';
+import { findProject, formal, open, projects, route, selectedDiscoveries, siteUrl, statistics } from '@/lib/research';
 
 const pages = {
   proofs: ['Proofs and certificates','Proof Library','Search public results, then inspect the full proofs, certificates and replay instructions.'],
@@ -59,13 +59,13 @@ function Timeline(){
 }
 function CataloguePage({proofs=false}:{proofs?:boolean}){
  const rows=projects.map(p=>({
-  slug:p.slug,title:p.title,track:p.track,discipline:p.discipline,scope:p.scope,relatedScopes:p.relatedScopes,formal:p.formal,
+  slug:p.slug,title:p.title,significance:p.assessment.significance,independentAI:p.assessment.independentAI,independentHuman:p.assessment.independentHuman,track:p.track,discipline:p.discipline,scope:p.scope,relatedScopes:p.relatedScopes,formal:p.formal,
   publication:formal.some(v=>v.slug===p.slug)?'Registered':p.publication,verification:p.verification,
   proof:proofs ? (p.artifacts.find(a=>a.kind==='certificate')??p.artifacts.find(a=>a.kind==='pdf')??p.artifacts[0]) : undefined,
   source:p.sources[0].label,date:p.date,summary:p.summary,registered:formal.some(v=>v.slug===p.slug),
-  search:[p.title,p.discipline,p.track,p.scope,p.verification,p.formal,p.summary,p.statement,p.question,...p.sources.map(s=>s.label)].join(' ')
- })).sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
- return <><Catalogue rows={rows}/><p><a className="text-link" href="/research-inventory.json" download>Download public inventory (JSON) ↓</a></p></>;
+  search:[p.title,p.discipline,p.track,p.scope,p.verification,p.formal,p.summary,p.statement,p.question,p.assessment.significance,...p.sources.map(s=>s.label)].join(' ')
+ }));
+ return <><Catalogue rows={rows} selected={selectedDiscoveries.map(p=>p.slug)}/><p><a className="text-link" href="/research-inventory.json" download>Download public inventory (JSON) ↓</a></p></>;
 }
 function Statistics(){
  const metrics = [

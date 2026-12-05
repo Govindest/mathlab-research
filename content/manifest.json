@@ -62,11 +62,11 @@
         }
       ],
       "repo": "sharp-rainbow-matching",
-      "featured": true,
       "registry": [
         "PALOMAR-2026-12-04-000021"
       ],
       "assessment": {
+        "significance": "The minimum-offset problem asks how much larger each family must be to force disjoint representatives. The three-by-three answer gives a sharp threshold at every eligible part size.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -133,8 +133,8 @@
         }
       ],
       "repo": "rainbow-matching-half-range",
-      "featured": true,
       "assessment": {
+        "significance": "The leading term across a range of family counts identifies a Turán-type structure in the asymptotic offset problem.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -204,8 +204,8 @@
         }
       ],
       "repo": "ouyang-restricted-sumsets",
-      "featured": true,
       "assessment": {
+        "significance": "The theorem locates a sharp large-prime threshold for how severely a sparse deletion rule can reduce a sumset. The boundary matters for the corresponding unrestricted-prime conjecture.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -221,7 +221,7 @@
       "publication": "Published",
       "verification": "Written proof",
       "question": "What is the largest logical dimension of a binary CSS code with ordered distances at least (3, 4)?",
-      "statement": "For every n ≥ 16, write Q=2ᵐ, m ≥ 5, with Q/2 ≤ n < Q. At n=Q/2 the maximum dimension is Q/2−2m. Above Q/2 the maximum is n−2m−1, except at n=Q−3 or Q−2, where it is n−2m−2. The upper bound includes degenerate codes.",
+      "statement": "For ordinary binary CSS codes without entanglement assistance, with ordered logical distances d_X ≥ 3 and d_Z ≥ 4, the following holds. For every n ≥ 16, write Q=2ᵐ, m ≥ 5, with Q/2 ≤ n < Q. At n=Q/2 the maximum dimension is Q/2−2m. Above Q/2 the maximum is n−2m−1, except at n=Q−3 or Q−2, where it is n−2m−2. The upper bound includes degenerate codes.",
       "math": "k_{\\max}(n)=\\begin{cases}n-2m&n=2^{m-1}\\\\n-2m-2&n\\in\\{2^m-3,2^m-2\\}\\\\n-2m-1&\\text{otherwise.}\\end{cases}",
       "summary": "At two lengths near a power of two, commutation forces one extra check. Explicit constructions meet each upper bound.",
       "antecedents": "Standard Reed–Muller shortenings supply antecedent constructions. The claim concerns the complete optimum and exceptional lengths.",
@@ -267,8 +267,8 @@
         }
       ],
       "repo": "asymmetric-css-dense-optima",
-      "featured": true,
       "assessment": {
+        "significance": "Exact dimension bounds with matching constructions settle an infinite range of binary CSS code lengths and account explicitly for degenerate codes.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -291,7 +291,7 @@
       "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
       "review": "Independent exact traversals and coverage checks are documented. The replay is computational evidence for the listed lengths.",
       "humanReview": "No public human peer review is documented in the cited artifact.",
-      "open": "Analytic optima and enumeration at further lengths.",
+      "open": "Analytic optima and enumeration at further lengths. Generalizing terminal elimination beyond the published two-split method is a separate research direction.",
       "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
       "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
       "date": "2026-12-04",
@@ -331,6 +331,11 @@
           "label": "Length 34 certificate proposal",
           "url": "https://github.com/daniel-munro/leaps-in-bounds/pull/244",
           "kind": "external"
+        },
+        {
+          "label": "Length-34 theorem and two-split elimination",
+          "url": "https://github.com/Govindest/nonoverlap-30/blob/v1.3.0/LENGTH_34.md",
+          "kind": "source"
         }
       ],
       "versions": [
@@ -351,8 +356,8 @@
         }
       ],
       "repo": "nonoverlap-30",
-      "featured": true,
       "assessment": {
+        "significance": "Matching upper and lower bounds determine the largest synchronization codes at five lengths. The length-34 replay also shows how exact elimination of the last two splits makes the search smaller.",
         "priority": "provisional",
         "independentAI": false,
         "independentHuman": false
@@ -382,7 +387,7 @@
       "publication": "Published",
       "verification": "Written proof",
       "question": "Zambrini Cruzeiro and Gisin ask whether a quantum behavior can require all Bob settings at the extremal setting count.",
-      "statement": "For finite X,A,B ≥ 2 in the stated Bell scenario, there is a quantum behavior nonlocal with K=Aˣ−X(A−1) Bob settings, which becomes local after deleting any one setting.",
+      "statement": "For integers X, A, B ≥ 2, consider a bipartite Bell scenario with X Alice settings, A outcomes per Alice setting and B outcomes per Bob setting. There is a finite-dimensional quantum behavior that is nonlocal with K = Aˣ − X(A − 1) Bob settings and becomes local after deleting any single Bob setting.",
       "math": "K=A^X-X(A-1).",
       "summary": "The behavior demonstrates that no single setting can be dropped while preserving its nonlocality.",
       "antecedents": "The construction uses a published facet theorem. The general Bell-facet question has a different scope.",
@@ -430,6 +435,7 @@
       ],
       "repo": "quantum-bob-setting-saturation",
       "assessment": {
+        "significance": "The result addresses whether every measurement setting on Bob’s side can be essential for demonstrating quantum nonlocality at the extremal setting count.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -500,6 +506,7 @@
       ],
       "repo": "ldoi-local-discrimination",
       "assessment": {
+        "significance": "Exact local discrimination values and equality cases clarify when restricted measurements can reach the bounds for these structured quantum ensembles.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -563,6 +570,7 @@
       ],
       "repo": "weighted-phylogeny-extrema",
       "assessment": {
+        "significance": "Optimizing over all rooted binary shapes identifies which trees offer the most distinguishable positive leaf weightings at fixed total weight.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -630,6 +638,7 @@
       ],
       "repo": "reduced-shear-identifiability",
       "assessment": {
+        "significance": "The constructions show how distinct lens parameters can give identical finite-bin data and identify a sharp stability exponent in a separate model.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -693,6 +702,7 @@
       ],
       "repo": "formal-kinetics-connectivity",
       "assessment": {
+        "significance": "The results give explicit constraints on where multiple equilibria can occur in positive-parameter space for specified reaction models.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -744,6 +754,11 @@
           "label": "Download reproducibility archive",
           "url": "https://github.com/Govindest/structured-sensing-optimality/releases/download/v0.1.0/mathlab-structured-sensing-v0.1.0.zip",
           "kind": "certificate"
+        },
+        {
+          "label": "All-period proof",
+          "url": "https://github.com/Govindest/structured-sensing-optimality/blob/v0.1.0/ALL_PERIOD_PROOF.md",
+          "kind": "source"
         }
       ],
       "versions": [
@@ -755,6 +770,7 @@
       ],
       "repo": "structured-sensing-optimality",
       "assessment": {
+        "significance": "The optimum is uniform over all schedules of the specified quota proportions and period multiples in the stated variance range. The period-six crossing gives a separate exact comparison beyond that range.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -816,6 +832,7 @@
         "PALOMAR-2026-12-05-000076"
       ],
       "assessment": {
+        "significance": "A strict improvement across every fixed order h ≥ 3 sharpens a uniform leading coefficient in greedy additive constructions.",
         "priority": "provisional",
         "independentAI": false,
         "independentHuman": false
@@ -889,6 +906,7 @@
         }
       ],
       "assessment": {
+        "significance": "Exact finite-width formulas give benchmarks for the geometry of two-increasing sequences. The growing-width problem retains a separate scope.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -960,6 +978,7 @@
         "PALOMAR-2026-12-03-000069"
       ],
       "assessment": {
+        "significance": "A counterexample at every odd prime identifies where a proposed relation between two characteristic filtrations of these groups breaks down.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -1010,6 +1029,7 @@
         "PALOMAR-2026-12-03-000101"
       ],
       "assessment": {
+        "significance": "The exact example establishes a concrete failure of recovering pole data from the specified real parts and coefficient ratios.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -1080,6 +1100,7 @@
       ],
       "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending.",
       "assessment": {
+        "significance": "A strict quantitative coefficient improvement sharpens the cubic upper bound for the greedy Sidon sequence. The exponent itself remains open.",
         "priority": "provisional",
         "independentAI": true,
         "independentHuman": false
@@ -1141,6 +1162,7 @@
         "PALOMAR-2026-11-29-000122"
       ],
       "assessment": {
+        "significance": "A full-domain Lean proof makes the conjecture and its arithmetic dependencies independently checkable, including for signed indices.",
         "priority": "known",
         "independentAI": true,
         "independentHuman": false
@@ -1606,5 +1628,44 @@
     "independentHuman": 0,
     "independentAI": 15,
     "publicPending": 1
-  }
+  },
+  "selectedDiscoveries": [
+    {
+      "slug": "asymmetric-css",
+      "proofLabel": "Full proof and citation audit",
+      "statement": "Exact optimum for every binary CSS length n ≥ 16 with ordered logical distances d_X ≥ 3 and d_Z ≥ 4.",
+      "limit": "Includes degenerate codes. The theorem covers ordinary binary CSS codes with no entanglement assistance."
+    },
+    {
+      "slug": "rainbow-thresholds",
+      "proofLabel": "Download manuscript PDF",
+      "statement": "For three families on three equal parts of size n, the sharp common offset is 6, 8, 12 for n = 3, 4, 5, and 3n − 2 for n ≥ 6.",
+      "limit": "The registered theorem covers the three-family, three-part case.",
+      "related": "rainbow-half-range"
+    },
+    {
+      "slug": "bell-setting-saturation",
+      "proofLabel": "Download manuscript PDF",
+      "statement": "With X Alice settings, A Alice outcomes and B Bob outcomes (X, A, B ≥ 2), a quantum behavior is nonlocal on K = Aˣ − X(A − 1) Bob settings and local after deleting any one.",
+      "limit": "The written proof and finite certificates address setting saturation. The general Bell-facet question is separate."
+    },
+    {
+      "slug": "ouyang-restricted-sumsets",
+      "proofLabel": "Download manuscript PDF",
+      "statement": "For sufficiently large primes, deleting at most one pair per element of B leaves at least |A| + |B| − 3 sums if |A| ≥ |B| ≥ 1 and |A| + 2|B| ≤ p + 5.",
+      "limit": "The arbitrary-prime conjecture remains open. Lev’s example at p + 6 gives sharpness."
+    },
+    {
+      "slug": "nonoverlapping-codes",
+      "proofLabel": "Download reproducibility archive",
+      "statement": "Exact unrestricted maxima and labelled extremizer counts for binary lengths 30–34. At length 34, the maximum is 104,308,960.",
+      "limit": "The release certifies two-split elimination. General terminal-elimination theory is a separate research direction."
+    },
+    {
+      "slug": "structured-sensing",
+      "proofLabel": "All-period proof",
+      "statement": "For cyclic quotas (3m, 2m, m), repeating ABAABC uniquely minimizes steady-state variance up to rotation through the stated cubic-root boundary.",
+      "limit": "The first transition is certified for period six. The transition over all longer periods is open."
+    }
+  ]
 }

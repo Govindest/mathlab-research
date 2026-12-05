@@ -1,15 +1,13 @@
 import type { Metadata } from 'next';
-import { siteUrl } from '@/lib/research';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Binary, Microscope, ShieldCheck } from 'lucide-react';
-import { ResearchCard, TextLink } from '@/components/research';
-import { projects, statistics } from '@/lib/research';
+import { SelectedDiscovery, TextLink } from '@/components/research';
+import { findProject, selectedDiscoveries, siteUrl, statistics } from '@/lib/research';
 
 export const metadata: Metadata = { alternates: { canonical: siteUrl ? siteUrl + '/' : undefined } };
 
 export default function Home() {
-  const picks=['rainbow-thresholds','asymmetric-css','ouyang-restricted-sumsets','nonoverlapping-codes'];
   return <>
     <section className="home-hero shell">
       <div className="hero-copy"><p className="eyebrow"><span className="small-rule"/>Public research catalogue</p>
@@ -25,8 +23,12 @@ export default function Home() {
       <div><span className="numeral">{statistics.palomar}</span><span>Palomar registrations</span></div>
       <div><span className="numeral">{statistics.programmes}</span><span>Research programmes</span></div>
     </div></div>
-    <section className="shell content-section"><div className="headline-row"><div><p className="eyebrow">Research highlights</p><h2>Selected results</h2></div><TextLink href="/catalogue/">View complete catalogue</TextLink></div>
-      <div className="research-grid">{picks.map(slug=><ResearchCard project={projects.find(p=>p.slug===slug)!} key={slug}/>)}</div>
+    <section className="shell content-section" aria-labelledby="selected-discoveries">
+      <div className="headline-row"><h2 id="selected-discoveries">Selected Discoveries</h2><TextLink href="/catalogue/">View complete catalogue</TextLink></div>
+      <div className="research-grid">{selectedDiscoveries.map(selection=><SelectedDiscovery
+        key={selection.slug} selection={selection} project={findProject(selection.slug)!}
+        related={selection.related ? findProject(selection.related) : undefined}
+      />)}</div>
     </section>
     <section className="shell content-section programmes"><div className="headline-row"><div><p className="eyebrow">Browse by programme</p><h2>Two research programmes</h2></div></div>
       <div className="programme-grid">

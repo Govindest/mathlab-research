@@ -1,7 +1,7 @@
 import data from '@/content/manifest.json';
 export type Project = (typeof data.projects)[number];
 export type Registration = (typeof data.formal)[number];
-export const { projects, open, formal, statistics } = data;
+export const { projects, open, formal, statistics, selectedDiscoveries } = data;
 export const findProject = (slug: string) => projects.find((p) => p.slug === slug);
 export const titleDate = (date: string) =>
   new Intl.DateTimeFormat('en', { dateStyle: 'medium', timeZone: 'UTC' }).format(new Date(date));

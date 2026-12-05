@@ -88,3 +88,39 @@ test('inventory, indexing policy, and feed are consistent', async ({ request }) 
     expect(await robots.text()).toMatch(/Disallow: \//);
   }
 });
+
+test('selected discoveries use the approved order and show the proof and scope', async ({ page }) => {
+  await page.goto('/');
+  const section = page.getByRole('region', { name: 'Selected Discoveries' });
+  const cards = section.getByRole('article');
+  await expect(cards).toHaveCount(manifest.selectedDiscoveries.length);
+  for (const [i, selection] of manifest.selectedDiscoveries.entries()) {
+    const project = manifest.projects.find(p=>p.slug===selection.slug)!;
+    await expect(cards.nth(i).getByRole('heading')).toHaveText(project.title);
+    await expect(cards.nth(i)).toContainText(selection.limit);
+    await expect(cards.nth(i).getByRole('link', {name:selection.proofLabel})).toHaveAttribute(
+      'href',project.artifacts.find(a=>a.label===selection.proofLabel)!.url);
+  }
+});
+
+test('catalogue sort works independently of filters and persists in the URL', async ({ page }) => {
+  await page.goto('/catalogue/');
+  const rows = page.locator('.catalogue-results li');
+  const sort = page.getByRole('combobox', { name: 'Sort by' });
+  await expect(rows.first().locator('h2')).toContainText('Exact asymmetric CSS');
+  await sort.selectOption('date');
+  const dates = await rows.locator('time').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('datetime')));
+  expect(dates).toEqual([...dates].sort().reverse());
+  await sort.selectOption('verification');
+  await expect(rows.first()).toContainText('Kernel checked');
+  await sort.selectOption('discipline');
+  await expect(rows.first().locator('.row-meta')).toContainText('Additive combinatorics');
+  await expect(page).toHaveURL(/sort=discipline/);
+  await page.reload();
+  await expect(sort).toHaveValue('discipline');
+  await page.getByRole('searchbox', {name:'Search research'}).fill('Ouyang');
+  await expect(rows).toHaveCount(1);
+  await page.getByRole('button', {name:'Clear filters'}).click();
+  await expect(rows).toHaveCount(manifest.projects.length);
+  await expect(sort).toHaveValue('discipline');
+});

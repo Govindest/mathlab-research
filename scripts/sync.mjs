@@ -22,6 +22,7 @@ const history = z.strictObject({
   date:isoDay,note:text,url
 });
 const assessment = z.strictObject({
+  significance:text,
   priority:z.enum(['provisional','known','reproduction','unassessed']),
   independentAI:z.boolean(),independentHuman:z.boolean(),humanReviewEvidence:source.optional()
 }).refine(v=>!v.independentHuman||v.humanReviewEvidence, 'Human review requires public evidence');
@@ -36,12 +37,15 @@ const project = z.strictObject({
   question:text,statement:text,math:text.nullable(),summary:text,antecedents:text,priority:text,
   review:text,humanReview:text,open:text,contributor:text,ai:text,date:isoDay,
   sources:z.array(source).min(1),artifacts:z.array(asset).min(1),versions:z.array(version),
-  repo:slug,featured:z.boolean().optional(),registry:z.array(text).optional(),
+  repo:slug,registry:z.array(text).optional(),
   preflight:z.array(preflight).optional(),publicationDetail:text.optional(),
   assessment,history:z.array(history).optional(),pending:z.array(source).optional()
 });
 const config = z.strictObject({
   schema:z.literal(1), projects:z.array(project).min(1),
+  selectedDiscoveries:z.array(z.strictObject({
+    slug,proofLabel:text,statement:text,limit:text,related:slug.optional()
+  })).min(1),
   open:z.array(z.strictObject({slug,title:text,track:z.enum(['Mathematics','Science']),
     discipline:text,question:text,url,related:slug}))
 });
@@ -55,12 +59,22 @@ const formalRecord = z.strictObject({
   names:z.array(text).min(1), challenge:url, solution:url, evidence:url,
   code:text, scope:text
 });
-const {projects,open} = config.parse(await read('catalogue.json'));
+const {projects,open,selectedDiscoveries} = config.parse(await read('catalogue.json'));
 const {entries} = z.strictObject({entries:z.array(approval)}).parse(await read('registrations.json'));
 const bySlug = new Map(projects.map((p) => [p.slug,p]));
 const keys = new Set();
 if (bySlug.size !== projects.length || new Set(open.map(q=>q.slug)).size !== open.length) {
   throw new Error('Duplicate project or open record');
+}
+const selections = new Set();
+for (const selection of selectedDiscoveries) {
+  const p = bySlug.get(selection.slug);
+  if (!p || selections.has(selection.slug)) throw new Error('Unknown or duplicate selection: '+selection.slug);
+  selections.add(selection.slug);
+  if (selection.related && (!bySlug.has(selection.related) || selection.related === selection.slug))
+    throw new Error('Invalid related selection: '+selection.related);
+  if (p.artifacts.filter(a=>a.label===selection.proofLabel && ['source','pdf','certificate'].includes(a.kind)).length !== 1)
+    throw new Error('Selection requires a unique proof artifact: '+selection.slug);
 }
 for (const q of open) if (!bySlug.has(q.related)) throw new Error('Unknown related project: ' + q.related);
 for (const p of projects) for (const a of p.registry ?? []) {
@@ -142,7 +156,7 @@ const statistics = {
   independentAI: count(p=>p.assessment.independentAI),
   publicPending: projects.reduce((total,p)=>total+(p.pending?.length??0),0),
 };
-const manifest = JSON.stringify({schema:1,projects,open,formal,statistics},null,2)+'\n';
+const manifest = JSON.stringify({schema:1,projects,open,formal,statistics,selectedDiscoveries},null,2)+'\n';
 if (check) {
   if (await readFile(path('manifest.json'),'utf8')!==manifest) throw new Error('Run npm run sync and commit the result');
 } else await writeFile(path('manifest.json'),manifest);

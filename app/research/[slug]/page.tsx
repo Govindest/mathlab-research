@@ -32,6 +32,7 @@ export default async function Research({params}:Props){
   <div className="detail-layout">
   <div className="prose detail-content">
    <section id="statement"><p className="eyebrow">Research statement</p><h2>Question and result</h2><p>{p.question}</p><p>{p.statement}</p>{p.math&&<MathBlock math={p.math}/>}</section>
+   <section id="significance"><h2>Research significance</h2><p>{p.assessment.significance}</p></section>
    <section id="verification"><h2>Verification and review</h2><p>{p.review}</p><p>{p.humanReview}</p>{p.publicationDetail&&<p>{p.publicationDetail}</p>}
     {registered.map(r=><FormalRecord record={r} key={r.id}/>)}
     {(p.preflight??[]).map(r=><p key={r.commit}><a href={'https://github.com/Govindest/'+p.repo+'/actions/runs/'+r.run}>{r.label} hosted verification ↗</a></p>)}</section>
