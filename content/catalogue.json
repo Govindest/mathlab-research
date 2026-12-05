@@ -1175,6 +1175,82 @@
           "url": "https://github.com/Govindest/bala-supercongruence/blob/main/NOVELTY_AUDIT.md"
         }
       ]
+    },
+    {
+      "slug": "point-scattering-invariance",
+      "title": "Exact scattering equivalence for noncongruent point arrays",
+      "track": "Science",
+      "discipline": "Mathematical physics",
+      "scope": "Complete",
+      "formal": "Partial",
+      "publication": "Published",
+      "verification": "Written proof",
+      "question": "Can exact complex transmission and the two separate reflection intensities identify a finite one-dimensional point array?",
+      "statement": "For each integer r ≥ 0, each fixed grid spacing d > 0 and each fixed common nonzero real delta strength, there are 2ʳ arrays of 3ʳ⁺¹ sites, pairwise distinct modulo translation and reflection, with identical complex transmission and both reflection intensities for all positive wavenumbers.",
+      "math": "2^r\\text{ arrays with }3^{r+1}\\text{ sites each}",
+      "summary": "Gap reversal and repeated same-orientation substitution produce arbitrarily large classes with the same scattering data.",
+      "antecedents": "Jaming’s Fourier example gives the nine-site base geometry up to reflection. The argument uses standard transfer matrices.",
+      "priority": "Priority for the exact multiple-scattering equality, scoped grid minimum and recursive multiplicity remains provisional.",
+      "review": "Independent AI-agent reconstruction and two exact computational replays support the result. Lean checks transfer algebra.",
+      "humanReview": "No independent human peer review is documented.",
+      "open": "Minimum off-grid diameter, minimum site count, sharp multiplicity bounds and identification with additional measurements.",
+      "contributor": "MathLab research note. Govind Ramanan directed the research program and coordinated verification.",
+      "ai": "AI agents contributed substantively to discovery, proof development, formalization, exact computation and independent adversarial review.",
+      "date": "2026-12-05",
+      "repo": "point-scattering-invariance",
+      "sources": [
+        {
+          "label": "Philippe Jaming, The Phase Retrieval Problem for Cyclotomic Crystals, page 7",
+          "url": "https://www.math.u-bordeaux.fr/~pjaming/exposes/2006-2010/marseille.pdf#page=7"
+        },
+        {
+          "label": "Ali Mostafazadeh, Transfer matrix in scattering theory",
+          "url": "https://arxiv.org/abs/2009.10507"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Manuscript PDF",
+          "url": "https://github.com/Govindest/point-scattering-invariance/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Repository and replay instructions",
+          "url": "https://github.com/Govindest/point-scattering-invariance",
+          "kind": "source"
+        },
+        {
+          "label": "GitHub release v0.1.0",
+          "url": "https://github.com/Govindest/point-scattering-invariance/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Exact replays and reproducibility archive",
+          "url": "https://github.com/Govindest/point-scattering-invariance/releases/download/v0.1.0/point-scattering-invariance-v0.1.0.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "date": "2026-12-05",
+          "url": "https://github.com/Govindest/point-scattering-invariance/releases/tag/v0.1.0"
+        }
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false,
+        "significance": "The construction proves unbounded nonuniqueness for exact complex transmission and both reflection intensities in a fixed one-dimensional scattering model."
+      },
+      "history": [
+        {
+          "kind": "Priority assessment",
+          "date": "2026-12-05",
+          "note": "The nine-site geometry was identified in Jaming’s Fourier example. Exact multiple-scattering priority remains provisional.",
+          "url": "https://www.math.u-bordeaux.fr/~pjaming/exposes/2006-2010/marseille.pdf#page=7"
+        }
+      ]
     }
   ],
   "open": [
@@ -1252,6 +1328,12 @@
       "proofLabel": "All-period proof",
       "statement": "For cyclic quotas (3m, 2m, m), repeating ABAABC uniquely minimizes steady-state variance up to rotation through the stated cubic-root boundary.",
       "limit": "The first transition is certified for period six. The transition over all longer periods is open."
+    },
+    {
+      "slug": "point-scattering-invariance",
+      "proofLabel": "Manuscript PDF",
+      "statement": "For each integer r ≥ 0, each fixed grid spacing d > 0 and each fixed common nonzero real delta strength, there are 2ʳ arrays of 3ʳ⁺¹ sites, pairwise distinct modulo translation and reflection, with identical complex transmission and both reflection intensities for all positive wavenumbers.",
+      "limit": "The diameter-12 minimum holds for the fixed grid and common strength. Lean checks the transfer identities."
     }
   ]
 }
