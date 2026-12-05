@@ -1251,6 +1251,70 @@
           "url": "https://www.math.u-bordeaux.fr/~pjaming/exposes/2006-2010/marseille.pdf#page=7"
         }
       ]
+    },
+    {
+      "slug": "lti-spectral-gap",
+      "title": "Periodic spectral-gap convergence counterexample",
+      "track": "Science",
+      "discipline": "Mathematical physics",
+      "scope": "Complete",
+      "formal": "Complete",
+      "publication": "Published",
+      "verification": "Kernel checked",
+      "question": "Does the local translation-invariant SDP hierarchy always converge to the true periodic thermodynamic gap?",
+      "statement": "For every integer q ≥ 3, the directed q-color interaction has periodic gap 1 on all rings of length at least q, whereas the local SDP has optimum 1/q at every admissible level.",
+      "math": "\\Delta_N=1\\quad(N\\ge q),\\qquad \\delta_{\\mathrm{LTI}}(n)=1/q.",
+      "summary": "A global condition on color changes is invisible to any fixed locality window, so the certified fraction of the gap can be arbitrarily small.",
+      "antecedents": "The ordinary Ising periodic gap and domain-wall parity are standard. The note applies the obstruction to the published hierarchy and gives a normalized q-color family.",
+      "priority": "Priority for the all-level clock-family separation remains provisional.",
+      "review": "An independent AI agent reconstructed the binary Ising mechanism. Lean checks the complete real diagonal theorem with both local pair-cutoff conventions. The manuscript proves the diagonal reduction of the Hermitian SDP.",
+      "humanReview": "No independent human peer review is documented.",
+      "open": "General positive-gap detection and exact convergence for noncommuting chains with a unique injective matrix-product ground state.",
+      "contributor": "MathLab research note. Govind Ramanan directed the research and verification workflows.",
+      "ai": "AI agents contributed substantively to discovery, proof, independent reconstruction, computation and formal verification.",
+      "date": "2026-12-05",
+      "repo": "lti-spectral-gap",
+      "sources": [
+        {
+          "label": "Rai et al., Quantum 10, 2065 (2026), Question in Section 5",
+          "url": "https://doi.org/10.22331/q-2026-04-13-2065"
+        }
+      ],
+      "artifacts": [
+        {
+          "label": "Manuscript PDF",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.1.0/manuscript.pdf",
+          "kind": "pdf"
+        },
+        {
+          "label": "Pinned Lean theorem and instructions",
+          "url": "https://github.com/Govindest/lti-spectral-gap/blob/v0.1.0/lean/ClockCounterexample.lean",
+          "kind": "source"
+        },
+        {
+          "label": "Release v0.1.0",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/tag/v0.1.0",
+          "kind": "release"
+        },
+        {
+          "label": "Reproducibility archive",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.1.0/lti-spectral-gap-v0.1.0.zip",
+          "kind": "certificate"
+        }
+      ],
+      "versions": [
+        {
+          "label": "v0.1.0",
+          "date": "2026-12-05",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/tag/v0.1.0"
+        }
+      ],
+      "assessment": {
+        "priority": "provisional",
+        "independentAI": true,
+        "independentHuman": false,
+        "significance": "The exact family answers the published unrestricted convergence question, with a certified-to-true ratio tending to zero across increasing finite local dimensions."
+      }
     }
   ],
   "open": [
