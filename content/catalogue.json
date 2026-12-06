@@ -1038,6 +1038,9 @@
     {
       "slug": "erdos-340",
       "title": "A strict cubic bound for the Mian–Chowla sequence",
+      "registry": [
+        "PALOMAR-2026-12-06-000072"
+      ],
       "track": "Mathematics",
       "discipline": "Additive combinatorics",
       "scope": "Partial",
@@ -1087,7 +1090,7 @@
       "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
       "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
       "repo": "erdos-340-cubic-bound",
-      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending.",
+      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. The exact 5 ppm bound is registered.",
       "preflight": [
         {
           "label": "Strict 5 ppm coefficient bound",

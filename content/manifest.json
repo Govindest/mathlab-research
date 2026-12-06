@@ -1087,6 +1087,9 @@
         }
       ],
       "repo": "erdos-340-cubic-bound",
+      "registry": [
+        "PALOMAR-2026-12-06-000072"
+      ],
       "preflight": [
         {
           "label": "Strict 5 ppm coefficient bound",
@@ -1098,7 +1101,7 @@
           ]
         }
       ],
-      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. Public registry entry pending.",
+      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. The exact 5 ppm bound is registered.",
       "assessment": {
         "significance": "A strict quantitative coefficient improvement sharpens the cubic upper bound for the greedy Sidon sequence. The exponent itself remains open.",
         "priority": "provisional",
@@ -1833,6 +1836,72 @@
       "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47686704616",
       "code": "theorem clock_counterexample_hermitian {q : ℕ} [NeZero q] (hq : 3 ≤ q) :\n    (∀ N, q ≤ N+1 → IsLeast (physicalSpectrum q (N+1)) 1) ∧\n      ∀ n R (hR : R ≤ n),\n        IsGreatest {δ | feasible (q := q) hR δ} (q : ℝ)⁻¹\n\ntheorem different_limits {q : ℕ} [NeZero q] (hq : 3 ≤ q)\n    (R : ℕ → ℕ) (hR : ∀ n, R n ≤ n) :\n    Tendsto (periodicGap q) atTop (𝓝 1) ∧\n      Tendsto (bound q R hR) atTop (𝓝 ((q : ℝ)⁻¹)) ∧\n      (q : ℝ)⁻¹ < 1 ∧ 0 < (q : ℝ)⁻¹",
       "scope": "For every integer q at least three, a frustration-free nearest-neighbour q-colour clock chain has periodic gap one on all rings of length at least q. The local translation-invariant gap SDP has exact value 1/q at every admissible locality, even with arbitrary Hermitian corrections. Both statements and their unequal limits are verified over the complex numbers. This answers the unrestricted exact-convergence question in Rai et al., Section 5. The distinct question of general positive-gap detection is open."
+    },
+    {
+      "slug": "erdos-340",
+      "id": "PALOMAR-2026-12-06-000072",
+      "version": 1,
+      "commit": "ebe8267e2c2210d83c71701eaf5dc45c91c83636",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=1",
+      "registeredAt": "2026-12-06T20:35:52Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "kernels": [
+        "Lean",
+        "con-ron",
+        "nanoda"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "Erdos340Palomar.strict_coefficient_bound"
+      ],
+      "challenge": "https://github.com/Govindest/erdos-340-cubic-bound/blob/ebe8267e2c2210d83c71701eaf5dc45c91c83636/Challenge.lean",
+      "solution": "https://github.com/Govindest/erdos-340-cubic-bound/blob/ebe8267e2c2210d83c71701eaf5dc45c91c83636/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47694176332",
+      "code": "theorem strict_coefficient_bound :\n    Filter.limsup (fun n : ℕ => 6 * (Finset.greedySidon (n-1) : ℝ) / (n : ℝ)^3)\n      Filter.atTop < 1 - (1 : ℝ)/200000",
+      "scope": "For the positive one-based greedy Sidon sequence a_n, the upper limit of 6 a_n/n^3 is strictly less than 1 minus 1/200000. The theorem concerns the cubic coefficient and does not determine the growth exponent."
     }
   ],
   "statistics": {
@@ -1844,7 +1913,7 @@
     "kernelVerified": 8,
     "conditional": 1,
     "supportingFormalization": 6,
-    "palomar": 7,
+    "palomar": 8,
     "independentHuman": 0,
     "independentAI": 17,
     "publicPending": 1
