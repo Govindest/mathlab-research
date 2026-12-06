@@ -1267,7 +1267,7 @@
       "summary": "A global condition on color changes is invisible to any fixed locality window, so the certified fraction of the gap can be arbitrarily small.",
       "antecedents": "The ordinary Ising periodic gap and domain-wall parity are standard. The note applies the obstruction to the published hierarchy and gives a normalized q-color family.",
       "priority": "The standard Ising spectrum and domain-wall parity are antecedents. Priority for the exact all-level q-colour separation remains provisional after source and citing-literature review.",
-      "review": "An independent AI agent reconstructed the binary Ising mechanism. Lean checks the complete real diagonal theorem with both local pair-cutoff conventions. The manuscript proves the diagonal reduction of the Hermitian SDP.",
+      "review": "An independent AI agent reconstructed the binary Ising mechanism. Lean checks the complete complex-vector periodic spectrum, the local SDP with arbitrary Hermitian corrections, and the distinct limits for both pair-cutoff conventions.",
       "humanReview": "No independent human peer review is documented.",
       "open": "General positive-gap detection and exact convergence for noncommuting chains with a unique injective matrix-product ground state.",
       "contributor": "MathLab research note. Govind Ramanan directed the research and verification workflows.",
@@ -1283,26 +1283,36 @@
       "artifacts": [
         {
           "label": "Manuscript PDF",
-          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.1.0/manuscript.pdf",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.2.0/manuscript.pdf",
           "kind": "pdf"
         },
         {
-          "label": "Pinned Lean theorem and instructions",
-          "url": "https://github.com/Govindest/lti-spectral-gap/blob/v0.1.0/lean/ClockCounterexample.lean",
+          "label": "Pinned Hermitian Lean theorem",
+          "url": "https://github.com/Govindest/lti-spectral-gap/blob/v0.2.0/lean/HermitianSDP.lean",
           "kind": "source"
         },
         {
-          "label": "Release v0.1.0",
-          "url": "https://github.com/Govindest/lti-spectral-gap/releases/tag/v0.1.0",
+          "label": "Published source-limit theorem",
+          "url": "https://github.com/Govindest/lti-spectral-gap/blob/v0.2.0/lean/SourceConvergence.lean",
+          "kind": "source"
+        },
+        {
+          "label": "Release v0.2.0",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/tag/v0.2.0",
           "kind": "release"
         },
         {
           "label": "Reproducibility archive",
-          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.1.0/lti-spectral-gap-v0.1.0.zip",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/download/v0.2.0/lti-spectral-gap-v0.2.0.zip",
           "kind": "certificate"
         }
       ],
       "versions": [
+        {
+          "label": "v0.2.0",
+          "url": "https://github.com/Govindest/lti-spectral-gap/releases/tag/v0.2.0",
+          "date": "2026-12-06"
+        },
         {
           "label": "v0.1.0",
           "date": "2026-12-05",
@@ -1360,7 +1370,7 @@
       "slug": "lti-spectral-gap",
       "proofLabel": "Manuscript PDF",
       "statement": "For each q ≥ 3, the periodic gap is 1 on every ring of length at least q. The Rai et al. locality-level SDP has exact value 1/q at every admissible level.",
-      "limit": "The clock family has q ground states. The published Lean proof covers the diagonal theorem; the manuscript gives the Hermitian SDP reduction."
+      "limit": "The clock family has q ground states. Lean checks arbitrary Hermitian corrections and the periodic spectrum over complex vectors."
     },
     {
       "slug": "asymmetric-css",
