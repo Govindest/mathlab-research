@@ -7,6 +7,7 @@
     {"slug":"gowers-long","id":"PALOMAR-2026-12-05-000075","version":1,"commit":"400682f22fd1943c54ce0c2c8c3f280ba4cde67d"},
     {"slug":"greedy-bh","id":"PALOMAR-2026-12-05-000076","version":1,"commit":"7b5dcf8612e214688a7d702aad852386c4b7b40e"},
     {"slug":"lti-spectral-gap","id":"PALOMAR-2026-12-06-000070","version":1,"commit":"32363975cc9c5d2a1ce1e8aef80969952fcf9068"},
-    {"slug":"erdos-340","id":"PALOMAR-2026-12-06-000072","version":1,"commit":"ebe8267e2c2210d83c71701eaf5dc45c91c83636"}
+    {"slug":"erdos-340","id":"PALOMAR-2026-12-06-000072","version":1,"commit":"ebe8267e2c2210d83c71701eaf5dc45c91c83636"},
+    {"slug":"gowers-long","id":"PALOMAR-2026-12-06-000075","version":1,"commit":"a3c23a539f2eea0a912bec30f25a9060bbb2d5ec"}
   ]
 }

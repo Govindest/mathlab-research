@@ -855,7 +855,7 @@
       "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
       "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
       "humanReview": "No public human peer review is documented in the cited artifact.",
-      "open": "General cubic-box conjecture and exact width-five formulas. The permanent registration currently covers width three.",
+      "open": "General cubic-box conjecture and exact width-five formulas. The permanent registrations cover widths three and four.",
       "sources": [
         {
           "label": "Gowers and Long, increasing tuples",
@@ -891,6 +891,7 @@
       "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
       "repo": "gowers-long-fixed-width",
       "registry": [
+        "PALOMAR-2026-12-06-000075",
         "PALOMAR-2026-12-05-000075"
       ],
       "preflight": [
