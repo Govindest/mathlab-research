@@ -214,12 +214,15 @@
     {
       "slug": "asymmetric-css",
       "title": "Exact asymmetric CSS code optima",
+      "registry": [
+        "PALOMAR-2026-12-06-000076"
+      ],
       "track": "Science",
       "discipline": "Quantum information",
       "scope": "Complete",
-      "formal": "None",
+      "formal": "Complete",
       "publication": "Published",
-      "verification": "Written proof",
+      "verification": "Kernel checked",
       "question": "What is the largest logical dimension of a binary CSS code with ordered distances at least (3, 4)?",
       "statement": "For ordinary binary CSS codes without entanglement assistance, with ordered logical distances d_X ≥ 3 and d_Z ≥ 4, the following holds. For every n ≥ 16, write Q=2ᵐ, m ≥ 5, with Q/2 ≤ n < Q. At n=Q/2 the maximum dimension is Q/2−2m. Above Q/2 the maximum is n−2m−1, except at n=Q−3 or Q−2, where it is n−2m−2. The upper bound includes degenerate codes.",
       "math": "k_{\\max}(n)=\\begin{cases}n-2m&n=2^{m-1}\\\\n-2m-2&n\\in\\{2^m-3,2^m-2\\}\\\\n-2m-1&\\text{otherwise.}\\end{cases}",
@@ -228,7 +231,7 @@
       "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
       "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
       "humanReview": "No public human peer review is documented in the cited artifact.",
-      "open": "Exact optima below length 16 and end-to-end Lean verification.",
+      "open": "Exact optima below length 16.",
       "sources": [
         {
           "label": "CSS constructions, Calderbank and Shor",
@@ -240,6 +243,11 @@
         }
       ],
       "artifacts": [
+        {
+          "label": "Kernel-checked matrix–submodule equivalence",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima/blob/f85d12c9a5aa58ba3250457792cdb2f6d18a7c62/Bridge.lean",
+          "kind": "source"
+        },
         {
           "label": "Repository and replay instructions",
           "url": "https://github.com/Govindest/asymmetric-css-dense-optima",

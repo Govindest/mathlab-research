@@ -217,9 +217,9 @@
       "track": "Science",
       "discipline": "Quantum information",
       "scope": "Complete",
-      "formal": "None",
+      "formal": "Complete",
       "publication": "Published",
-      "verification": "Written proof",
+      "verification": "Kernel checked",
       "question": "What is the largest logical dimension of a binary CSS code with ordered distances at least (3, 4)?",
       "statement": "For ordinary binary CSS codes without entanglement assistance, with ordered logical distances d_X ≥ 3 and d_Z ≥ 4, the following holds. For every n ≥ 16, write Q=2ᵐ, m ≥ 5, with Q/2 ≤ n < Q. At n=Q/2 the maximum dimension is Q/2−2m. Above Q/2 the maximum is n−2m−1, except at n=Q−3 or Q−2, where it is n−2m−2. The upper bound includes degenerate codes.",
       "math": "k_{\\max}(n)=\\begin{cases}n-2m&n=2^{m-1}\\\\n-2m-2&n\\in\\{2^m-3,2^m-2\\}\\\\n-2m-1&\\text{otherwise.}\\end{cases}",
@@ -228,7 +228,7 @@
       "priority": "Priority is provisional. The linked note gives the specific antecedents and limits.",
       "review": "Independent AI-assisted reconstruction and checks are documented in the research package.",
       "humanReview": "No public human peer review is documented in the cited artifact.",
-      "open": "Exact optima below length 16 and end-to-end Lean verification.",
+      "open": "Exact optima below length 16.",
       "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
       "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
       "date": "2026-12-05",
@@ -243,6 +243,11 @@
         }
       ],
       "artifacts": [
+        {
+          "label": "Kernel-checked matrix–submodule equivalence",
+          "url": "https://github.com/Govindest/asymmetric-css-dense-optima/blob/f85d12c9a5aa58ba3250457792cdb2f6d18a7c62/Bridge.lean",
+          "kind": "source"
+        },
         {
           "label": "Repository and replay instructions",
           "url": "https://github.com/Govindest/asymmetric-css-dense-optima",
@@ -267,6 +272,9 @@
         }
       ],
       "repo": "asymmetric-css-dense-optima",
+      "registry": [
+        "PALOMAR-2026-12-06-000076"
+      ],
       "assessment": {
         "significance": "Exact dimension bounds with matching constructions settle an infinite range of binary CSS code lengths and account explicitly for degenerate codes.",
         "priority": "provisional",
@@ -1970,6 +1978,72 @@
       "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47696068294",
       "code": "theorem width_four_exact (n : ℕ) :\n    rectangularMaximalLength 4 n n = 2*n - n % 2\n\ntheorem width_four_rectangular_upper (m n : ℕ) :\n    rectangularMaximalLength 4 m n ≤ m+n",
       "scope": "This formalization proves that the maximum length of a two-increasing sequence in a box of side lengths 4, n, and n is 2n minus n modulo 2, and that its length in a box of side lengths 4, m, and n is at most m+n."
+    },
+    {
+      "slug": "asymmetric-css",
+      "id": "PALOMAR-2026-12-06-000076",
+      "version": 1,
+      "commit": "f85d12c9a5aa58ba3250457792cdb2f6d18a7c62",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000076&version=1",
+      "registeredAt": "2026-12-06T21:56:43Z",
+      "lean": "leanprover/lean4:v4.36.0",
+      "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "axioms": [
+        "propext",
+        "Quot.sound",
+        "Classical.choice"
+      ],
+      "kernels": [
+        "Lean",
+        "con-ron",
+        "nanoda"
+      ],
+      "dependencies": [
+        {
+          "name": "mathlib",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+        },
+        {
+          "name": "plausible",
+          "revision": "054b228ce0ac61d767c6e71ba73a24728f191b72"
+        },
+        {
+          "name": "LeanSearchClient",
+          "revision": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9"
+        },
+        {
+          "name": "importGraph",
+          "revision": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0"
+        },
+        {
+          "name": "proofwidgets",
+          "revision": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+        },
+        {
+          "name": "aesop",
+          "revision": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a"
+        },
+        {
+          "name": "Qq",
+          "revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b"
+        },
+        {
+          "name": "batteries",
+          "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458"
+        },
+        {
+          "name": "Cli",
+          "revision": "50810f72af7618bee62fe9800dc26e806c188703"
+        }
+      ],
+      "names": [
+        "MathLab.CSS.Certification.asymmetric_css_exact"
+      ],
+      "challenge": "https://github.com/Govindest/asymmetric-css-dense-optima/blob/f85d12c9a5aa58ba3250457792cdb2f6d18a7c62/Challenge.lean",
+      "solution": "https://github.com/Govindest/asymmetric-css-dense-optima/blob/f85d12c9a5aa58ba3250457792cdb2f6d18a7c62/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47699492948",
+      "code": "theorem asymmetric_css_exact : Source.ExactOptimality",
+      "scope": "For every m at least five and every length n from 2^(m-1) to 2^m-1, the maximum logical dimension of a binary CSS code with ordered distance thresholds (3,4) is n-2m at the half cube, n-2m-2 at lengths 2^m-3 and 2^m-2, and n-2m-1 at every other length in that interval. The upper bound includes degenerate codes and redundant check rows. The result includes attaining checks for every length in the interval."
     }
   ],
   "statistics": {
@@ -1978,10 +2052,10 @@
     "completeOriginalProvisional": 13,
     "partial": 4,
     "exactComputations": 1,
-    "kernelVerified": 8,
+    "kernelVerified": 9,
     "conditional": 1,
     "supportingFormalization": 6,
-    "palomar": 9,
+    "palomar": 10,
     "independentHuman": 0,
     "independentAI": 17,
     "publicPending": 1
