@@ -107,7 +107,11 @@ test('catalogue sort works independently of filters and persists in the URL', as
   await page.goto('/catalogue/');
   const rows = page.locator('.catalogue-results li');
   const sort = page.getByRole('combobox', { name: 'Sort by' });
-  await expect(rows.first().locator('h2')).toContainText('Exact asymmetric CSS');
+  const firstFeatured = manifest.projects.find(
+    project => project.slug === manifest.selectedDiscoveries[0].slug,
+  );
+  expect(firstFeatured).toBeDefined();
+  await expect(rows.first().locator('h2')).toContainText(firstFeatured!.title);
   await sort.selectOption('date');
   const dates = await rows.locator('time').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('datetime')));
   expect(dates).toEqual([...dates].sort().reverse());
