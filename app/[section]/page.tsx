@@ -44,9 +44,13 @@ function Verification(){
  </>;
 }
 function Publications(){
+ const pending = projects.flatMap(project => {
+   const submissions: ReadonlyArray<{ url: string; label: string }> = project.pending ?? [];
+   return submissions.map(submission => ({ project, submission }));
+ });
  return <>
    <section className="content-section first-section"><h2>Permanent registry entries</h2><ul className="line-list">{formal.map(r=><li key={r.id}><Link href={route(r.slug)}>{findProject(r.slug)?.title}</Link><a href={r.registryUrl}>{r.id} ↗</a></li>)}</ul></section>
-   <section className="content-section"><h2>Public submissions awaiting a decision</h2><ul className="line-list">{projects.flatMap(p=>(p.pending??[]).map(s=><li key={s.url}><Link href={route(p.slug)}>{p.title}</Link><a href={s.url}>{s.label} ↗</a></li>))}</ul></section>
+   {pending.length > 0 && <section className="content-section"><h2>Public submissions awaiting a decision</h2><ul className="line-list">{pending.map(({ project, submission })=><li key={submission.url}><Link href={route(project.slug)}>{project.title}</Link><a href={submission.url}>{submission.label} ↗</a></li>)}</ul></section>}
    <section className="content-section"><h2>Research packages</h2><ul className="release-list">{projects.map(p=><li key={p.slug}><div><h3><Link href={route(p.slug)}>{p.title}</Link></h3><p>{p.publicationDetail??p.verification}</p></div><div className="release-links">{p.artifacts.filter(a=>['release','doi','pdf'].includes(a.kind)).slice(0,3).map(a=><a key={a.url} href={a.url}>{a.kind==='release'?'Release':a.kind==='pdf'?'PDF':'Zenodo DOI'} ↗</a>)}<a href={'/cite/'+p.slug+'.bib'} download={p.slug+'.bib'}>BibTeX ↓</a></div></li>)}</ul></section>
  </>;
 }
