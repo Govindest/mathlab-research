@@ -968,6 +968,11 @@
           "label": "Download manuscript PDF",
           "url": "https://github.com/Govindest/coclass-two-counterexample/releases/download/v2.0.0/coclass-two-expanded.pdf",
           "kind": "pdf"
+        },
+        {
+          "label": "LeftToSolve receipt #12151 (order-729 counterexample, queued)",
+          "url": "https://lefttosolve.com/r/12151",
+          "kind": "external"
         }
       ],
       "versions": [
@@ -986,6 +991,7 @@
       "registry": [
         "PALOMAR-2026-12-03-000069"
       ],
+      "publicationDetail": "LeftToSolve receipt #12151 records the queued submission of the checked order-729 counterexample, which refutes the second-center inclusion in the stated conjunction. The odd-prime family has a separate Palomar registration.",
       "assessment": {
         "significance": "A counterexample at every odd prime identifies where a proposed relation between two characteristic filtrations of these groups breaks down.",
         "priority": "provisional",
