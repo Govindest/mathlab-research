@@ -333,7 +333,7 @@
           "kind": "pdf"
         },
         {
-          "label": "Length 34 certificate proposal",
+          "label": "Leaps in Bounds literature data, lengths 3–35",
           "url": "https://github.com/daniel-munro/leaps-in-bounds/pull/244",
           "kind": "external"
         },
@@ -376,14 +376,15 @@
           "date": "2026-12-05",
           "note": "The current release extends the exact upper bound and labelled enumeration through length 34. The archival DOI covers lengths 30–33.",
           "url": "https://github.com/Govindest/nonoverlap-30/releases/tag/v1.3.0"
+        },
+        {
+          "kind": "Scope update",
+          "date": "2026-12-07",
+          "note": "Leaps in Bounds merged binary non-overlapping-code literature data for lengths 3–35. The merged length-34 entries record lower and upper bounds from the literature. MathLab’s exact length-34 certificate is in the linked research release.",
+          "url": "https://github.com/daniel-munro/leaps-in-bounds/blob/36feb7f022de2fa1b7863ba2b6596d9a7a1bca02/literature/bounds/binary-nonoverlapping-code.csv"
         }
       ],
-      "pending": [
-        {
-          "label": "Leaps in Bounds #244 · open pull request",
-          "url": "https://github.com/daniel-munro/leaps-in-bounds/pull/244"
-        }
-      ]
+      "pending": []
     },
     {
       "slug": "bell-setting-saturation",
