@@ -1,14 +1,64 @@
 {
   "entries": [
-    {"slug":"bala-supercongruence","id":"PALOMAR-2026-11-29-000122","version":1,"commit":"d123423ddc52ead576ae182643b86f6495fe1a4a"},
-    {"slug":"coclass-two","id":"PALOMAR-2026-12-03-000069","version":1,"commit":"de6712e9c320e361fa70a4923b8858d3e214bcb9"},
-    {"slug":"six-pole-nonuniqueness","id":"PALOMAR-2026-12-03-000101","version":1,"commit":"40e178f282bf54524b9371a0d184002f9d0fc863"},
-    {"slug":"rainbow-thresholds","id":"PALOMAR-2026-12-04-000021","version":1,"commit":"abc49c714178ec50a57cee86f3038e17be1e7398"},
-    {"slug":"gowers-long","id":"PALOMAR-2026-12-05-000075","version":1,"commit":"400682f22fd1943c54ce0c2c8c3f280ba4cde67d"},
-    {"slug":"greedy-bh","id":"PALOMAR-2026-12-05-000076","version":1,"commit":"7b5dcf8612e214688a7d702aad852386c4b7b40e"},
-    {"slug":"lti-spectral-gap","id":"PALOMAR-2026-12-06-000070","version":1,"commit":"32363975cc9c5d2a1ce1e8aef80969952fcf9068"},
-    {"slug":"erdos-340","id":"PALOMAR-2026-12-06-000072","version":1,"commit":"ebe8267e2c2210d83c71701eaf5dc45c91c83636"},
-    {"slug":"gowers-long","id":"PALOMAR-2026-12-06-000075","version":1,"commit":"a3c23a539f2eea0a912bec30f25a9060bbb2d5ec"},
-    {"slug":"asymmetric-css","id":"PALOMAR-2026-12-06-000076","version":1,"commit":"f85d12c9a5aa58ba3250457792cdb2f6d18a7c62"}
+    {
+      "slug": "bala-supercongruence",
+      "id": "PALOMAR-2026-11-29-000122",
+      "version": 1,
+      "commit": "d123423ddc52ead576ae182643b86f6495fe1a4a"
+    },
+    {
+      "slug": "coclass-two",
+      "id": "PALOMAR-2026-12-03-000069",
+      "version": 1,
+      "commit": "de6712e9c320e361fa70a4923b8858d3e214bcb9"
+    },
+    {
+      "slug": "six-pole-nonuniqueness",
+      "id": "PALOMAR-2026-12-03-000101",
+      "version": 1,
+      "commit": "40e178f282bf54524b9371a0d184002f9d0fc863"
+    },
+    {
+      "slug": "rainbow-thresholds",
+      "id": "PALOMAR-2026-12-04-000021",
+      "version": 1,
+      "commit": "abc49c714178ec50a57cee86f3038e17be1e7398"
+    },
+    {
+      "slug": "gowers-long",
+      "id": "PALOMAR-2026-12-05-000075",
+      "version": 1,
+      "commit": "400682f22fd1943c54ce0c2c8c3f280ba4cde67d"
+    },
+    {
+      "slug": "greedy-bh",
+      "id": "PALOMAR-2026-12-05-000076",
+      "version": 1,
+      "commit": "7b5dcf8612e214688a7d702aad852386c4b7b40e"
+    },
+    {
+      "slug": "lti-spectral-gap",
+      "id": "PALOMAR-2026-12-06-000070",
+      "version": 1,
+      "commit": "32363975cc9c5d2a1ce1e8aef80969952fcf9068"
+    },
+    {
+      "slug": "erdos-340",
+      "id": "PALOMAR-2026-12-06-000072",
+      "version": 2,
+      "commit": "637f99e762dcd67544680cb51bbc725eb155a709"
+    },
+    {
+      "slug": "gowers-long",
+      "id": "PALOMAR-2026-12-06-000075",
+      "version": 1,
+      "commit": "a3c23a539f2eea0a912bec30f25a9060bbb2d5ec"
+    },
+    {
+      "slug": "asymmetric-css",
+      "id": "PALOMAR-2026-12-06-000076",
+      "version": 1,
+      "commit": "f85d12c9a5aa58ba3250457792cdb2f6d18a7c62"
+    }
   ]
 }

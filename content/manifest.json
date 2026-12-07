@@ -1054,7 +1054,7 @@
       "publication": "Published",
       "verification": "Kernel checked",
       "question": "Erdős Problem 340 asks for the growth exponent of the positive greedy Sidon sequence.",
-      "statement": "For the positive one-based Mian–Chowla sequence the normalized cubic coefficient has strict limsup below 1−1/200000. This is the exact 5 ppm improvement.",
+      "statement": "For the positive one-based Mian–Chowla sequence the normalized cubic coefficient has strict limsup below 1−164/1000000.",
       "math": "\\limsup_{n\\to\\infty}\\frac{6a_n}{n^3}<1-\\frac1{200000}.",
       "summary": "The proof improves the constant in a cubic upper bound without deciding the sequence’s growth exponent.",
       "antecedents": "The note credits Jia’s earlier cubic coefficient and Stöhr’s work. Priority remains provisional pending full source comparison.",
@@ -1086,6 +1086,11 @@
           "label": "Manuscript PDF",
           "url": "https://github.com/Govindest/erdos-340-cubic-bound/blob/253c277cb7b1a39d5a8b5022c00a768c3bcdc3d1/manuscript.pdf",
           "kind": "pdf"
+        },
+        {
+          "label": "Palomar version 1 (5 ppm)",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=1",
+          "kind": "external"
         }
       ],
       "versions": [
@@ -1093,6 +1098,11 @@
           "label": "baseline-v1",
           "url": "https://github.com/Govindest/erdos-340-cubic-bound/releases/tag/baseline-v1",
           "date": "2026-11-28"
+        },
+        {
+          "label": "Palomar version 2 (164 ppm)",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=2",
+          "date": "2026-12-07"
         }
       ],
       "repo": "erdos-340-cubic-bound",
@@ -1110,7 +1120,7 @@
           ]
         }
       ],
-      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. The exact 5 ppm bound is registered.",
+      "publicationDetail": "Palomar version 2 registers the 164 ppm bound. Version 1 retains the 5 ppm bound.",
       "assessment": {
         "significance": "A strict quantitative coefficient improvement sharpens the cubic upper bound for the greedy Sidon sequence. The exponent itself remains open.",
         "priority": "provisional",
@@ -1849,10 +1859,10 @@
     {
       "slug": "erdos-340",
       "id": "PALOMAR-2026-12-06-000072",
-      "version": 1,
-      "commit": "ebe8267e2c2210d83c71701eaf5dc45c91c83636",
-      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=1",
-      "registeredAt": "2026-12-06T20:35:52Z",
+      "version": 2,
+      "commit": "637f99e762dcd67544680cb51bbc725eb155a709",
+      "registryUrl": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=2",
+      "registeredAt": "2026-12-07T14:58:12Z",
       "lean": "leanprover/lean4:v4.36.0",
       "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
       "axioms": [
@@ -1906,11 +1916,11 @@
       "names": [
         "Erdos340Palomar.strict_coefficient_bound"
       ],
-      "challenge": "https://github.com/Govindest/erdos-340-cubic-bound/blob/ebe8267e2c2210d83c71701eaf5dc45c91c83636/Challenge.lean",
-      "solution": "https://github.com/Govindest/erdos-340-cubic-bound/blob/ebe8267e2c2210d83c71701eaf5dc45c91c83636/Solution.lean",
-      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47694176332",
-      "code": "theorem strict_coefficient_bound :\n    Filter.limsup (fun n : ℕ => 6 * (Finset.greedySidon (n-1) : ℝ) / (n : ℝ)^3)\n      Filter.atTop < 1 - (1 : ℝ)/200000",
-      "scope": "For the positive one-based greedy Sidon sequence a_n, the upper limit of 6 a_n/n^3 is strictly less than 1 minus 1/200000. The theorem concerns the cubic coefficient and does not determine the growth exponent."
+      "challenge": "https://github.com/Govindest/erdos-340-cubic-bound/blob/637f99e762dcd67544680cb51bbc725eb155a709/Challenge.lean",
+      "solution": "https://github.com/Govindest/erdos-340-cubic-bound/blob/637f99e762dcd67544680cb51bbc725eb155a709/Solution.lean",
+      "evidence": "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47740028978",
+      "code": "theorem strict_coefficient_bound :\n    Filter.limsup (fun n : ℕ => 6 * (Finset.greedySidon (n-1) : ℝ) / (n : ℝ)^3)\n      Filter.atTop < 1 - (164 : ℝ)/1000000",
+      "scope": "For the positive one-based greedy Sidon sequence a_n, the upper limit of 6 a_n/n^3 is strictly less than 1 minus 164/1000000. The theorem concerns the cubic coefficient and does not determine the growth exponent."
     },
     {
       "slug": "gowers-long",

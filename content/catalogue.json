@@ -1057,7 +1057,7 @@
       "publication": "Published",
       "verification": "Kernel checked",
       "question": "Erdős Problem 340 asks for the growth exponent of the positive greedy Sidon sequence.",
-      "statement": "For the positive one-based Mian–Chowla sequence the normalized cubic coefficient has strict limsup below 1−1/200000. This is the exact 5 ppm improvement.",
+      "statement": "For the positive one-based Mian–Chowla sequence the normalized cubic coefficient has strict limsup below 1−164/1000000.",
       "math": "\\limsup_{n\\to\\infty}\\frac{6a_n}{n^3}<1-\\frac1{200000}.",
       "summary": "The proof improves the constant in a cubic upper bound without deciding the sequence’s growth exponent.",
       "antecedents": "The note credits Jia’s earlier cubic coefficient and Stöhr’s work. Priority remains provisional pending full source comparison.",
@@ -1086,6 +1086,11 @@
           "label": "Manuscript PDF",
           "url": "https://github.com/Govindest/erdos-340-cubic-bound/blob/253c277cb7b1a39d5a8b5022c00a768c3bcdc3d1/manuscript.pdf",
           "kind": "pdf"
+        },
+        {
+          "label": "Palomar version 1 (5 ppm)",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=1",
+          "kind": "external"
         }
       ],
       "versions": [
@@ -1093,13 +1098,18 @@
           "label": "baseline-v1",
           "date": "2026-11-28",
           "url": "https://github.com/Govindest/erdos-340-cubic-bound/releases/tag/baseline-v1"
+        },
+        {
+          "label": "Palomar version 2 (164 ppm)",
+          "date": "2026-12-07",
+          "url": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000072&version=2"
         }
       ],
       "date": "2026-11-28",
       "contributor": "MathLab research project. Govind Ramanan is the public project contact. See the source for its specific attribution.",
       "ai": "AI systems contributed substantively to the work. The linked project records specify the research, proof, checking and writing roles.",
       "repo": "erdos-340-cubic-bound",
-      "publicationDetail": "The Apache-2.0 5 ppm snapshot has passed hosted preflight and intake verification. The exact 5 ppm bound is registered.",
+      "publicationDetail": "Palomar version 2 registers the 164 ppm bound. Version 1 retains the 5 ppm bound.",
       "preflight": [
         {
           "label": "Strict 5 ppm coefficient bound",
